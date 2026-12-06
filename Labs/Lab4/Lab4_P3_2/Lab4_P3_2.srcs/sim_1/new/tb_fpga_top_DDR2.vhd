@@ -43,7 +43,7 @@ architecture behavior of tb_fpga_top_DDR2 is
 
     -- Clock period definitions
     constant  clk_period   :  time     :=  10 ns;
-    constant  clk_per_sym  :  integer  :=  868;
+    constant  clk_per_sym  :  integer  :=  864; --868
     constant  symbol_len   :  time     :=  clk_period*clk_per_sym;  --   100  MHz  /  115200  =  868.1  clock/symbol
 
 
@@ -278,26 +278,26 @@ begin
         
         procedure save_pgm (
             file f_out  : text;
-            n_rows  : in integer
+            n_cols  : in integer
         ) is
         begin
             write(L_OUT, string'("P2"));
-            writeline(PGM_OUT, L_OUT);
+            writeline(f_out, L_OUT);
             
-            write(L_OUT, integer'image(cols));
+            write(L_OUT, integer'image(n_cols));
             write(L_OUT, string'(" "));
             write(L_OUT, integer'image(rows));
-            writeline(PGM_OUT, L_OUT);
+            writeline(f_out, L_OUT);
             
             write(L_OUT, integer'image(max_val));
-            writeline(PGM_OUT, L_OUT);
+            writeline(f_out, L_OUT);
             
             for i in 0 to rows - 1 loop
-                for x in 0 to cols - 1 loop
-                    write(L_OUT, img_out(i * rows + i));
+                for x in 0 to n_cols - 1 loop
+                    write(L_OUT, img_out(x * rows + i));
                     write(L_OUT, string'("  "));
                 end loop;
-                writeline(PGM_OUT, L_OUT);
+                writeline(f_out, L_OUT);
             end loop;
         end save_pgm;
         

@@ -1,8 +1,8 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-| Date             : Thu Nov 19 00:10:22 2026
-| Host             : DESKTOP-RDVBQR0 running 64-bit major release  (build 9200)
+| Date             : Mon Nov 23 14:49:01 2026
+| Host             : Pacheco running 64-bit major release  (build 9200)
 | Command          : report_power -file fpga_top_power_routed.rpt -pb fpga_top_power_summary_routed.pb -rpx fpga_top_power_routed.rpx
 | Design           : fpga_top
 | Device           : xc7a100tcsg324-1
@@ -30,7 +30,7 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.061        |
+| Total On-Chip Power (W)  | 1.062        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
 | Dynamic (W)              | 0.954        |
@@ -52,16 +52,16 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.023 |       44 |       --- |             --- |
-| Slice Logic              |     0.008 |     9299 |       --- |             --- |
-|   LUT as Logic           |     0.007 |     3480 |     63400 |            5.49 |
-|   Register               |    <0.001 |     3605 |    126800 |            2.84 |
+| Clocks                   |     0.024 |       44 |       --- |             --- |
+| Slice Logic              |     0.008 |     9302 |       --- |             --- |
+|   LUT as Logic           |     0.007 |     3476 |     63400 |            5.48 |
+|   Register               |    <0.001 |     3607 |    126800 |            2.84 |
 |   LUT as Distributed RAM |    <0.001 |      352 |     19000 |            1.85 |
 |   CARRY4                 |    <0.001 |      182 |     15850 |            1.15 |
 |   F7/F8 Muxes            |    <0.001 |       42 |     63400 |            0.07 |
 |   LUT as Shift Register  |    <0.001 |       68 |     19000 |            0.36 |
-|   Others                 |    <0.001 |      296 |       --- |             --- |
-| Signals                  |     0.009 |     7061 |       --- |             --- |
+|   Others                 |    <0.001 |      297 |       --- |             --- |
+| Signals                  |     0.009 |     7065 |       --- |             --- |
 | Block RAM                |    <0.001 |        1 |       135 |            0.74 |
 | MMCM                     |     0.222 |        2 |         6 |           33.33 |
 | PLL                      |     0.090 |        1 |         6 |           16.67 |
@@ -69,7 +69,7 @@ Table of Contents
 | PHASER                   |     0.072 |       14 |       --- |             --- |
 | XADC                     |     0.004 |        1 |       --- |             --- |
 | Static Power             |     0.108 |          |           |                 |
-| Total                    |     1.061 |          |           |                 |
+| Total                    |     1.062 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -79,7 +79,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
 +-----------+-------------+-----------+-------------+------------+
-| Vccint    |       1.000 |     0.086 |       0.068 |      0.018 |
+| Vccint    |       1.000 |     0.086 |       0.069 |      0.018 |
 | Vccaux    |       1.800 |     0.272 |       0.253 |      0.018 |
 | Vcco33    |       3.300 |     0.004 |       0.000 |      0.004 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
@@ -192,9 +192,9 @@ Table of Contents
 | fpga_top                         |     0.954 |
 |   clk_wiz                        |     0.107 |
 |     inst                         |     0.107 |
-|   mig_7series                    |     0.844 |
+|   mig_7series                    |     0.845 |
 |     u_mig_7series_0_mig          |     0.842 |
-|       temp_mon_enabled.u_tempmon |     0.006 |
+|       temp_mon_enabled.u_tempmon |     0.007 |
 |       u_ddr2_infrastructure      |     0.207 |
 |       u_memc_ui_top_axi          |     0.628 |
 |   top_0                          |     0.003 |

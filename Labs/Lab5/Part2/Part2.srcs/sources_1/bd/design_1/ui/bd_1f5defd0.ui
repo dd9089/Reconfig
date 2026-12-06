@@ -1,0 +1,64 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0.19  2019-03-26 bk=1.5019 VDI=41 GEI=35 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port usb_uart -pg 1 -lvl 7 -x 2120 -y 900 -defaultsOSRD
+preplace port DDR2_0 -pg 1 -lvl 7 -x 2120 -y 70 -defaultsOSRD
+preplace port dip_switches_16bits -pg 1 -lvl 7 -x 2120 -y 310 -defaultsOSRD
+preplace port led_16bits -pg 1 -lvl 7 -x 2120 -y 340 -defaultsOSRD
+preplace port reset -pg 1 -lvl 0 -x 0 -y 360 -defaultsOSRD
+preplace port sys_clock -pg 1 -lvl 0 -x 0 -y 390 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 4 -x 1140 -y 710 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -x 1570 -y 720 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 740 -y 520 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 110 -y 380 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -x 400 -y 500 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 6 -x 1960 -y 910 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -x 1570 -y 310 -defaultsOSRD
+preplace inst mig_7series_0 -pg 1 -lvl 6 -x 1960 -y 120 -defaultsOSRD
+preplace inst rst_mig_7series_0_81M -pg 1 -lvl 4 -x 1140 -y 430 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 6 -x 1960 -y 320 -defaultsOSRD
+preplace inst axi_timer_0 -pg 1 -lvl 6 -x 1960 -y 710 -defaultsOSRD
+preplace inst axi_timer_1 -pg 1 -lvl 6 -x 1960 -y 490 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 2 -x 400 -y 740 -defaultsOSRD
+preplace inst axi_intc_0 -pg 1 -lvl 3 -x 740 -y 720 -defaultsOSRD
+preplace netloc microblaze_0_Clk 1 1 5 220 610 590 630 900 620 1410 590 1820
+preplace netloc clk_wiz_1_locked 1 1 1 200 380n
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 2 610 620 860J
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 3 580 820 NJ 820 1430J
+preplace netloc mdm_1_debug_sys_rst 1 1 3 230 600 NJ 600 860
+preplace netloc reset_1 1 0 6 20 460 210 390 NJ 390 890J 540 NJ 540 1740J
+preplace netloc sys_clock_1 1 0 1 NJ 390
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 4 600 590 NJ 590 1390 600 1830
+preplace netloc mig_7series_0_ui_clk 1 3 4 910 330 1400 570 1800J 230 2080
+preplace netloc mig_7series_0_mmcm_locked 1 3 4 910 530 NJ 530 1720J 10 2090
+preplace netloc mig_7series_0_ui_clk_sync_rst 1 3 4 900 580 NJ 580 1810J 240 2100
+preplace netloc rst_mig_7series_0_81M_peripheral_aresetn 1 4 2 1380 560 1760J
+preplace netloc clk_wiz_1_clk_out2 1 1 5 N 400 NJ 400 880J 550 NJ 550 1750J
+preplace netloc axi_timer_0_interrupt 1 1 6 210 830 NJ 830 NJ 830 NJ 830 NJ 830 2080
+preplace netloc axi_timer_1_interrupt 1 1 6 230 810 NJ 810 NJ 810 1420J 630 1840J 600 2080
+preplace netloc xlconcat_0_dout 1 2 1 570 740n
+preplace netloc microblaze_0_dlmb_1 1 4 1 N 690
+preplace netloc microblaze_0_ilmb_1 1 4 1 N 710
+preplace netloc microblaze_0_debug 1 3 1 870 510n
+preplace netloc microblaze_0_M_AXI_DP 1 4 1 1370 150n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 5 1 1790 260n
+preplace netloc axi_uartlite_0_UART 1 6 1 NJ 900
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 1 1730 90n
+preplace netloc mig_7series_0_DDR2 1 6 1 NJ 70
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 5 1 N 300
+preplace netloc axi_gpio_0_GPIO 1 6 1 NJ 310
+preplace netloc axi_gpio_0_GPIO2 1 6 1 2090J 330n
+preplace netloc microblaze_0_axi_periph_M03_AXI 1 5 1 1780 320n
+preplace netloc microblaze_0_axi_periph_M04_AXI 1 5 1 1770 340n
+preplace netloc microblaze_0_axi_periph_M05_AXI 1 2 4 620 610 NJ 610 NJ 610 1710
+preplace netloc axi_intc_0_interrupt 1 3 1 880 680n
+levelinfo -pg 1 0 110 400 740 1140 1570 1960 2120
+pagesize -pg 1 -db -bbox -sgen -110 0 2300 990
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_board_cnt":"11",
+   "da_mb_cnt":"1"
+}

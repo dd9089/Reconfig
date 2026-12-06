@@ -63,8 +63,6 @@ architecture Behavioral of tb_median_top is
           0,   0,   0,
           0,   0,   0);
 
-    -- expected o_med after columns 5..20 (windows starting at column 1..16)
-    -- windows 1,4,7,10,13,16 are the designed ones above, the rest are overlaps
     constant expected : int_array(0 to n_cols - 5) := (
         50, 50, 55, 99, 55, 120, 128, 15, 14, 13, 15, 200, 215, 215, 77, 77);
 

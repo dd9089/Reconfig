@@ -43,7 +43,7 @@ architecture behavior of tb_fpga_top_DDR2 is
 
     -- Clock period definitions
     constant  clk_period   :  time     :=  10 ns;
-    constant  clk_per_sym  :  integer  :=  868;
+    constant  clk_per_sym  :  integer  :=  64; --868
     constant  symbol_len   :  time     :=  clk_period*clk_per_sym;  --   100  MHz  /  115200  =  868.1  clock/symbol
 
 

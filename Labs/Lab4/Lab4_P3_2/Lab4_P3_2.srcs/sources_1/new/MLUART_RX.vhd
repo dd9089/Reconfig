@@ -14,6 +14,7 @@
 --
 -- Revision:
 -- Revision 0.01 - File Created
+-- Revision 0.02 - Added 2-FF synchronizer on UART_RX and when others in FSM
 -- Additional Comments:
 --
 ----------------------------------------------------------------------------------
@@ -23,8 +24,8 @@ use IEEE.NUMERIC_STD.ALL;
 use IEEE.STD_LOGIC_UNSIGNED.ALL;
 
 entity MLUART_RX is
-port ( 	CLK_100MHZ         : in std_logic;
-      	clk_en_16_x_baud   : in std_logic;
+port (  CLK_100MHZ         : in std_logic;
+        clk_en_16_x_baud   : in std_logic;
         read_data_complete : out std_logic;
         data_out           : out std_logic_vector(7 downto 0);
         UART_RX            : in std_logic);
@@ -39,9 +40,29 @@ signal scount4 : std_logic_vector (3 downto 0) := (others => '0');
 signal sdata_out : std_logic_vector (7 downto 0);
 signal sdata_read : std_logic_vector (7 downto 0);
 
+-- synchronizer for the asynchronous UART_RX pin (idle level is '1')
+signal rx_sync1 : std_logic := '1';
+signal rx_sync2 : std_logic := '1';
+
 begin
 
 data_out <= sdata_out;
+
+-- Synchronizer: first flip-flop
+process(CLK_100MHZ)
+begin
+  if CLK_100MHZ'event and CLK_100MHZ = '1' then
+    rx_sync1 <= UART_RX;
+  end if;
+end process;
+
+-- Synchronizer: second flip-flop
+process(CLK_100MHZ)
+begin
+  if CLK_100MHZ'event and CLK_100MHZ = '1' then
+    rx_sync2 <= rx_sync1;
+  end if;
+end process;
 
 -- State Machine: transitions
 process(CLK_100MHZ)
@@ -49,7 +70,7 @@ begin
   if CLK_100MHZ'event and CLK_100MHZ = '1' then
     if clk_en_16_x_baud = '1' then
        case sstateRX is
-         when idle      => if UART_RX = '0' then sstateRX <= rstart; end if;
+         when idle      => if rx_sync2 = '0' then sstateRX <= rstart; end if;
 
          when rstart    => if scount4 = X"F" then sstateRX <= rd0; end if;
          when rd0       => if scount4 = X"F" then sstateRX <= rd1; end if;
@@ -60,9 +81,10 @@ begin
          when rd5       => if scount4 = X"F" then sstateRX <= rd6; end if;
          when rd6       => if scount4 = X"F" then sstateRX <= rd7; end if;
          when rd7       => if scount4 = X"F" then sstateRX <= rstop; end if;
-    
+
          when rstop     => sstateRX <= read_strobe;
          when read_strobe => sstateRX <= idle;
+         when others    => sstateRX <= idle;
       end case;
     end if;
   end if;
@@ -73,7 +95,7 @@ process(sstateRX)
 begin
   case sstateRX is
     when read_strobe =>  read_data_complete <= '1';
-	when others      =>  read_data_complete <= '0';
+    when others      =>  read_data_complete <= '0';
   end case;
 end process;
 
@@ -96,8 +118,8 @@ begin
   if CLK_100MHZ'event and CLK_100MHZ = '1' then
     if clk_en_16_x_baud = '1' then
        case sstateRX is
-	 when rstart|rd0|rd1|rd2|rd3|rd4|rd5|rd6|rd7|rstop => scount4 <= scount4 + '1';
-	 when others => scount4 <= (others => '0');
+         when rstart|rd0|rd1|rd2|rd3|rd4|rd5|rd6|rd7|rstop => scount4 <= scount4 + '1';
+         when others => scount4 <= (others => '0');
        end case;
     end if;
   end if;
@@ -108,12 +130,10 @@ begin
   if CLK_100MHZ'event and CLK_100MHZ = '1' then
     if clk_en_16_x_baud = '1' then
       case sstateRX is
-        when rd0|rd1|rd2|rd3|rd4|rd5|rd6|rd7 => 
-		  
-         if scount4 = X"7" then 
-	   sdata_read <=  UART_RX & sdata_read(7 downto 1); 
-         end if;
-		  
+        when rd0|rd1|rd2|rd3|rd4|rd5|rd6|rd7 =>
+          if scount4 = X"7" then
+            sdata_read <= rx_sync2 & sdata_read(7 downto 1);
+          end if;
         when others => null;
       end case;
     end if;
@@ -121,4 +141,3 @@ begin
 end process;
 
 end RTL;
-

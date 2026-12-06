@@ -16,10 +16,11 @@ z = floor(imgSize/20);
 delete(instrfind);
 
 % Create a serial port object
-serialPort = serial('COM5', 'BaudRate', 115200, 'DataBits', 8, 'Parity', 'none', 'StopBit', 1, 'OutputBufferSize', imgSize, 'InputBufferSize', imgSize, 'Timeout', 120);
+serialPort = serial('COM3', 'BaudRate', 115200, 'DataBits', 8, 'Parity', 'none', 'StopBit', 1, 'OutputBufferSize', imgSize, 'InputBufferSize', imgSize, 'Timeout', 120);
 
 % open the serial port for reading/writing
 fopen(serialPort);
+flushinput(serialPort);
 
 % send image to the FPGA
 
@@ -57,8 +58,8 @@ im_final = fread(serialPort, imgSize, 'uint8'); toc;
 fprintf('Sending Filter-Readback Command to FPGA... '); tic;
 fwrite(serialPort, hex2dec('03'), 'uint8'); toc;
 
-% fprintf('Reading back from FPGA... '); tic;
-% % TODO Modify the second parameter to match the size of the filtered image
+fprintf('Reading back from FPGA... '); tic;
+% TODO Modify the second parameter to match the size of the filtered image
 im_final_filtered = fread(serialPort, imgSize - 2*numRows, 'uint8'); toc;
 
 fprintf('Got %d raw bytes\n', numel(im_final));
@@ -70,6 +71,13 @@ im_final_filtered = reshape(im_final_filtered, [numRows numCols-2]);
 
 % close the serial port
 fclose(serialPort);
+
+d = find(im_final ~= double(im_orig));
+fprintf('%d wrong bytes\n', numel(d));
+if ~isempty(d)
+    fprintf('first wrong at index %d: sent %d, got %d\n', d(1), im_orig(d(1)), im_final(d(1)));
+    figure; imshow(mat2gray(im_final)); title('Received (failed)');
+end
 
 % Analyze and display results
 if isequal(im_orig, im_final)
