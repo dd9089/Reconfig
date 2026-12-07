@@ -6,7 +6,7 @@
 <Project Version="7" Minor="40" Path="c:/users/diego/documents/reconfig/labs/lab5/part3/part3.tmp/mult_coproc_v1_0_project/mult_coproc_v1_0_project.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
-    <Option Name="Id" Val="c465b5ad1fa042f1ab1c79df26040718"/>
+    <Option Name="Id" Val="c6a3e0d0f41a4ec785e61c21891c6f98"/>
     <Option Name="Part" Val="xc7a100tcsg324-1"/>
     <Option Name="CompiledLibDir" Val="$PCACHEDIR/compile_simlib"/>
     <Option Name="CompiledLibDirXSim" Val=""/>
@@ -62,14 +62,7 @@
   <FileSets Version="1" Minor="31">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PPRDIR/../../../../../../../../../Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/mult_coproc_1.0/hdl/mult_coproc_v1_0_M00_AXIS.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val=""/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../../../../../Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/mult_coproc_1.0/hdl/mult_coproc_v1_0_S00_AXIS.vhd">
+      <File Path="$PPRDIR/../../../../../../../../../Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/mult_coproc_1.0/src/mult2.vhd">
         <FileInfo>
           <Attr Name="Library" Val=""/>
           <Attr Name="UsedIn" Val="synthesis"/>

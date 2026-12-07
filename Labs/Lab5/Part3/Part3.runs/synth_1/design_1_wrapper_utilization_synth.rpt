@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-| Date         : Fri Dec  4 17:33:50 2026
+| Date         : Mon Dec  7 15:16:30 2026
 | Host         : Pacheco running 64-bit major release  (build 9200)
 | Command      : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
 | Design       : design_1_wrapper
@@ -160,6 +160,7 @@ Table of Contents
 | design_1_xbar_0                  |    1 |
 | design_1_rst_mig_7series_0_81M_0 |    1 |
 | design_1_rst_clk_wiz_1_100M_0    |    1 |
+| design_1_mult_coproc_0_0         |    1 |
 | design_1_mig_7series_0_0         |    1 |
 | design_1_microblaze_0_0          |    1 |
 | design_1_mdm_1_0                 |    1 |
@@ -169,6 +170,8 @@ Table of Contents
 | design_1_dlmb_v10_0              |    1 |
 | design_1_dlmb_bram_if_cntlr_0    |    1 |
 | design_1_clk_wiz_1_0             |    1 |
+| design_1_axis_data_fifo_1_0      |    1 |
+| design_1_axis_data_fifo_0_0      |    1 |
 | design_1_axi_uartlite_0_1        |    1 |
 | design_1_axi_timer_1_0           |    1 |
 | design_1_axi_timer_0_1           |    1 |

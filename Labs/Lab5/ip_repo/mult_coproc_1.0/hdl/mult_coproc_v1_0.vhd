@@ -47,72 +47,52 @@ end mult_coproc_v1_0;
 architecture arch_imp of mult_coproc_v1_0 is
 
 	-- component declaration
-	component mult_coproc_v1_0_S00_AXIS is
-		generic (
-		C_S_AXIS_TDATA_WIDTH	: integer	:= 32
-		);
-		port (
-		S_AXIS_ACLK	: in std_logic;
-		S_AXIS_ARESETN	: in std_logic;
-		S_AXIS_TREADY	: out std_logic;
-		S_AXIS_TDATA	: in std_logic_vector(C_S_AXIS_TDATA_WIDTH-1 downto 0);
-		S_AXIS_TSTRB	: in std_logic_vector((C_S_AXIS_TDATA_WIDTH/8)-1 downto 0);
-		S_AXIS_TLAST	: in std_logic;
-		S_AXIS_TVALID	: in std_logic
-		);
-	end component mult_coproc_v1_0_S00_AXIS;
-
-	component mult_coproc_v1_0_M00_AXIS is
-		generic (
-		C_M_AXIS_TDATA_WIDTH	: integer	:= 32;
-		C_M_START_COUNT	: integer	:= 32
-		);
-		port (
-		M_AXIS_ACLK	: in std_logic;
-		M_AXIS_ARESETN	: in std_logic;
-		M_AXIS_TVALID	: out std_logic;
-		M_AXIS_TDATA	: out std_logic_vector(C_M_AXIS_TDATA_WIDTH-1 downto 0);
-		M_AXIS_TSTRB	: out std_logic_vector((C_M_AXIS_TDATA_WIDTH/8)-1 downto 0);
-		M_AXIS_TLAST	: out std_logic;
-		M_AXIS_TREADY	: in std_logic
-		);
-	end component mult_coproc_v1_0_M00_AXIS;
-
+    component mult2 
+    is generic (
+        C_S_AXIS_TDATA_WIDTH    : integer    := 32; 
+        C_M_AXIS_TDATA_WIDTH    : integer    := 32
+    ); port ( 
+        clk     : in std_logic;
+        resetn  : in std_logic;
+        i_data  : in std_logic_vector(C_S_AXIS_TDATA_WIDTH-1 downto 0);
+        i_valid : in std_logic;
+        o_data  : out std_logic_vector(C_M_AXIS_TDATA_WIDTH-1 downto 0);
+        o_valid : out std_logic
+        );
+    end component;
+    signal out_valid, out_valid_hold : std_logic;
+    signal out_data, out_data_hold  : std_logic_vector(C_M00_AXIS_TDATA_WIDTH-1 downto 0);
 begin
+    mult2_inst : mult2 
+ generic map (
+    C_S_AXIS_TDATA_WIDTH    => C_S00_AXIS_TDATA_WIDTH,
+    C_M_AXIS_TDATA_WIDTH    => C_M00_AXIS_TDATA_WIDTH
+) port map ( 
+    clk     => s00_axis_aclk,
+    resetn  => s00_axis_aresetn,
+    i_data  => s00_axis_tdata,
+    i_valid => s00_axis_tvalid,
+    o_data  => out_data,
+    o_valid => out_valid
+);
+s00_axis_tready <= '1';
+m00_axis_tstrb <= (others => '1');
+m00_axis_tvalid <= out_valid_hold;
+m00_axis_tlast <= out_valid_hold;
+m00_axis_tdata <= out_data_hold;
 
--- Instantiation of Axi Bus Interface S00_AXIS
-mult_coproc_v1_0_S00_AXIS_inst : mult_coproc_v1_0_S00_AXIS
-	generic map (
-		C_S_AXIS_TDATA_WIDTH	=> C_S00_AXIS_TDATA_WIDTH
-	)
-	port map (
-		S_AXIS_ACLK	=> s00_axis_aclk,
-		S_AXIS_ARESETN	=> s00_axis_aresetn,
-		S_AXIS_TREADY	=> s00_axis_tready,
-		S_AXIS_TDATA	=> s00_axis_tdata,
-		S_AXIS_TSTRB	=> s00_axis_tstrb,
-		S_AXIS_TLAST	=> s00_axis_tlast,
-		S_AXIS_TVALID	=> s00_axis_tvalid
-	);
-
--- Instantiation of Axi Bus Interface M00_AXIS
-mult_coproc_v1_0_M00_AXIS_inst : mult_coproc_v1_0_M00_AXIS
-	generic map (
-		C_M_AXIS_TDATA_WIDTH	=> C_M00_AXIS_TDATA_WIDTH,
-		C_M_START_COUNT	=> C_M00_AXIS_START_COUNT
-	)
-	port map (
-		M_AXIS_ACLK	=> m00_axis_aclk,
-		M_AXIS_ARESETN	=> m00_axis_aresetn,
-		M_AXIS_TVALID	=> m00_axis_tvalid,
-		M_AXIS_TDATA	=> m00_axis_tdata,
-		M_AXIS_TSTRB	=> m00_axis_tstrb,
-		M_AXIS_TLAST	=> m00_axis_tlast,
-		M_AXIS_TREADY	=> m00_axis_tready
-	);
-
-	-- Add user logic here
-
-	-- User logic ends
+process (m00_axis_aclk) is
+begin
+    if (rising_edge(m00_axis_aclk)) then
+        if (out_valid = '1' or m00_axis_tready = '1') then
+            out_valid_hold <= out_valid;
+            out_data_hold <= out_data;
+        else 
+            out_valid_hold <= out_valid_hold;
+            out_data_hold <= out_data_hold;
+        end if;
+    end if;
+end process;
+    
 
 end arch_imp;

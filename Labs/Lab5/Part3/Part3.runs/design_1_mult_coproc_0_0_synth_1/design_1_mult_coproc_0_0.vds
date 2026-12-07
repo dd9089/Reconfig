@@ -1,0 +1,431 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Dec  7 15:14:37 2026
+# Process ID: 20292
+# Current directory: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.runs/design_1_mult_coproc_0_0_synth_1
+# Command line: vivado.exe -log design_1_mult_coproc_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_mult_coproc_0_0.tcl
+# Log file: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.runs/design_1_mult_coproc_0_0_synth_1/design_1_mult_coproc_0_0.vds
+# Journal file: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.runs/design_1_mult_coproc_0_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source design_1_mult_coproc_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/mult_coproc_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.1/data/ip'.
+Command: synth_design -top design_1_mult_coproc_0_0 -part xc7a100tcsg324-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 21328 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 751.797 ; gain = 176.832
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_mult_coproc_0_0' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ip/design_1_mult_coproc_0_0/synth/design_1_mult_coproc_0_0.vhd:75]
+	Parameter C_S00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_START_COUNT bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'mult_coproc_v1_0' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/hdl/mult_coproc_v1_0.vhd:5' bound to instance 'U0' of component 'mult_coproc_v1_0' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ip/design_1_mult_coproc_0_0/synth/design_1_mult_coproc_0_0.vhd:130]
+INFO: [Synth 8-638] synthesizing module 'mult_coproc_v1_0' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/hdl/mult_coproc_v1_0.vhd:47]
+	Parameter C_S00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_START_COUNT bound to: 32 - type: integer 
+	Parameter C_S_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'mult2' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/src/mult2.vhd:34' bound to instance 'mult2_inst' of component 'mult2' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/hdl/mult_coproc_v1_0.vhd:66]
+INFO: [Synth 8-638] synthesizing module 'mult2' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/src/mult2.vhd:48]
+	Parameter C_S_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'mult2' (1#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/src/mult2.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'mult_coproc_v1_0' (2#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/hdl/mult_coproc_v1_0.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'design_1_mult_coproc_0_0' (3#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ip/design_1_mult_coproc_0_0/synth/design_1_mult_coproc_0_0.vhd:75]
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port s00_axis_tstrb[3]
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port s00_axis_tstrb[2]
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port s00_axis_tstrb[1]
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port s00_axis_tstrb[0]
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port s00_axis_tlast
+WARNING: [Synth 8-3331] design mult_coproc_v1_0 has unconnected port m00_axis_aresetn
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 820.781 ; gain = 245.816
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 820.781 ; gain = 245.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 820.781 ; gain = 245.816
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 921.531 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.096 . Memory (MB): peak = 923.562 ; gain = 2.031
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 923.562 ; gain = 348.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 923.562 ; gain = 348.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 923.562 ; gain = 348.598
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'out_data_d2_reg' and it is trimmed from '64' to '32' bits. [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/src/mult2.vhd:82]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 923.562 ; gain = 348.598
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 4     
+	                1 Bit    Registers := 4     
++---Multipliers : 
+	                32x32  Multipliers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module mult2 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 3     
+	                1 Bit    Registers := 3     
++---Multipliers : 
+	                32x32  Multipliers := 1     
+Module mult_coproc_v1_0 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.srcs/sources_1/bd/design_1/ipshared/e4ef/src/mult2.vhd:82]
+DSP Report: Generating DSP U0/mult2_inst/out_data_d20, operation Mode is: A''*B.
+DSP Report: register U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: register U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: Generating DSP U0/mult2_inst/out_data_d2_reg, operation Mode is: (PCIN>>17)+A*B2.
+DSP Report: register U0/mult2_inst/data_d2_reg is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: register U0/mult2_inst/out_data_d2_reg is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: Generating DSP U0/mult2_inst/out_data_d20, operation Mode is: A2*B''.
+DSP Report: register U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: register U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: register U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d20.
+DSP Report: Generating DSP U0/mult2_inst/out_data_d2_reg, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register U0/mult2_inst/data_d2_reg is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: register U0/mult2_inst/out_data_d2_reg is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: register U0/mult2_inst/out_data_d2_reg is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+DSP Report: operator U0/mult2_inst/out_data_d20 is absorbed into DSP U0/mult2_inst/out_data_d2_reg.
+INFO: [Synth 8-3917] design design_1_mult_coproc_0_0 has port s00_axis_tready driven by constant 1
+INFO: [Synth 8-3917] design design_1_mult_coproc_0_0 has port m00_axis_tstrb[3] driven by constant 1
+INFO: [Synth 8-3917] design design_1_mult_coproc_0_0 has port m00_axis_tstrb[2] driven by constant 1
+INFO: [Synth 8-3917] design design_1_mult_coproc_0_0 has port m00_axis_tstrb[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_mult_coproc_0_0 has port m00_axis_tstrb[0] driven by constant 1
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port s00_axis_tstrb[3]
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port s00_axis_tstrb[2]
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port s00_axis_tstrb[1]
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port s00_axis_tstrb[0]
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port s00_axis_tlast
+WARNING: [Synth 8-3331] design design_1_mult_coproc_0_0 has unconnected port m00_axis_aresetn
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[47]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[46]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[45]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[44]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[43]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[42]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[41]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[40]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[39]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[38]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[37]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[36]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[35]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[34]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[33]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[32]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[31]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[30]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[29]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[28]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[27]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[26]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[25]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[24]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[23]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[22]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[21]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[20]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[19]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[18]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[17]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[16]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[15]) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[47]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[46]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[45]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[44]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[43]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[42]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[41]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[40]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[39]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[38]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[37]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[36]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[35]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[34]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[33]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[32]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[31]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[30]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[29]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[28]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[27]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[26]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[25]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[24]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[23]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[22]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[21]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[20]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[19]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[18]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+INFO: [Synth 8-3332] Sequential element (U0/mult2_inst/out_data_d2_reg[17]__0) is unused and will be removed from module design_1_mult_coproc_0_0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 923.562 ; gain = 348.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping  Report (see note below)
++-------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name              | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|design_1_mult_coproc_0_0 | A''*B            | 18     | 16     | -      | -      | 48     | 2    | 0    | -    | -    | -     | 0    | 0    | 
+|design_1_mult_coproc_0_0 | (PCIN>>17)+A*B2  | 16     | 16     | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 1    | 
+|design_1_mult_coproc_0_0 | A2*B''           | 18     | 18     | -      | -      | 48     | 1    | 2    | -    | -    | -     | 0    | 0    | 
+|design_1_mult_coproc_0_0 | (PCIN>>17)+A2*B2 | 18     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
++-------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 954.145 ; gain = 379.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 954.219 ; gain = 379.254
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 973.410 ; gain = 398.445
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |CARRY4    |     4|
+|2     |DSP48E1   |     1|
+|3     |DSP48E1_1 |     1|
+|4     |DSP48E1_3 |     1|
+|5     |LUT1      |     1|
+|6     |LUT2      |    17|
+|7     |LUT3      |     1|
+|8     |FDRE      |    53|
++------+----------+------+
+
+Report Instance Areas: 
++------+---------------+-----------------+------+
+|      |Instance       |Module           |Cells |
++------+---------------+-----------------+------+
+|1     |top            |                 |    79|
+|2     |  U0           |mult_coproc_v1_0 |    79|
+|3     |    mult2_inst |mult2            |    46|
++------+---------------+-----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 983.516 ; gain = 305.770
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 983.516 ; gain = 408.551
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 7 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 983.516 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+92 Infos, 14 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:33 . Memory (MB): peak = 983.516 ; gain = 666.566
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 983.516 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.runs/design_1_mult_coproc_0_0_synth_1/design_1_mult_coproc_0_0.dcp' has been generated.
+WARNING: [Common 17-576] 'use_project_ipc' is deprecated. This option is deprecated and no longer used.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_mult_coproc_0_0, cache-ID = d2517726b20c8a76
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 983.516 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3/Part3.runs/design_1_mult_coproc_0_0_synth_1/design_1_mult_coproc_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_mult_coproc_0_0_utilization_synth.rpt -pb design_1_mult_coproc_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  7 15:15:23 2026...

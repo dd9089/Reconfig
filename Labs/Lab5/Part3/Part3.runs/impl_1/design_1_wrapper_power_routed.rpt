@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-| Date             : Fri Dec  4 17:37:01 2026
+| Date             : Mon Dec  7 15:19:46 2026
 | Host             : Pacheco running 64-bit major release  (build 9200)
 | Command          : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
 | Design           : design_1_wrapper
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.156        |
+| Total On-Chip Power (W)  | 1.172        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.048        |
+| Dynamic (W)              | 1.063        |
 | Device Static (W)        | 0.109        |
 | Effective TJA (C/W)      | 4.6          |
 | Max Ambient (C)          | 79.7         |
@@ -52,24 +52,25 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.039 |       26 |       --- |             --- |
-| Slice Logic              |     0.012 |    18839 |       --- |             --- |
-|   LUT as Logic           |     0.010 |     7062 |     63400 |           11.14 |
+| Clocks                   |     0.042 |       26 |       --- |             --- |
+| Slice Logic              |     0.012 |    19423 |       --- |             --- |
+|   LUT as Logic           |     0.010 |     7289 |     63400 |           11.50 |
 |   LUT as Distributed RAM |    <0.001 |      576 |     19000 |            3.03 |
-|   Register               |    <0.001 |     7575 |    126800 |            5.97 |
-|   CARRY4                 |    <0.001 |      266 |     15850 |            1.68 |
-|   F7/F8 Muxes            |    <0.001 |      139 |     63400 |            0.22 |
-|   LUT as Shift Register  |    <0.001 |      257 |     19000 |            1.35 |
-|   Others                 |    <0.001 |      915 |       --- |             --- |
-| Signals                  |     0.017 |    13875 |       --- |             --- |
-| Block RAM                |     0.002 |       16 |       135 |           11.85 |
+|   Register               |    <0.001 |     7822 |    126800 |            6.17 |
+|   CARRY4                 |    <0.001 |      288 |     15850 |            1.82 |
+|   F7/F8 Muxes            |    <0.001 |      137 |     63400 |            0.22 |
+|   LUT as Shift Register  |    <0.001 |      258 |     19000 |            1.36 |
+|   Others                 |    <0.001 |      956 |       --- |             --- |
+| Signals                  |     0.018 |    14474 |       --- |             --- |
+| Block RAM                |     0.011 |     18.5 |       135 |           13.70 |
 | MMCM                     |     0.219 |        2 |         6 |           33.33 |
 | PLL                      |     0.115 |        1 |         6 |           16.67 |
+| DSPs                     |     0.003 |        3 |       240 |            1.25 |
 | I/O                      |     0.530 |       82 |       210 |           39.05 |
 | PHASER                   |     0.110 |       14 |       --- |             --- |
 | XADC                     |     0.004 |        1 |       --- |             --- |
 | Static Power             |     0.109 |          |           |                 |
-| Total                    |     1.156 |          |           |                 |
+| Total                    |     1.172 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -79,8 +80,8 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
 +-----------+-------------+-----------+-------------+------------+
-| Vccint    |       1.000 |     0.125 |       0.106 |      0.018 |
-| Vccaux    |       1.800 |     0.302 |       0.283 |      0.018 |
+| Vccint    |       1.000 |     0.139 |       0.121 |      0.019 |
+| Vccaux    |       1.800 |     0.301 |       0.283 |      0.018 |
 | Vcco33    |       3.300 |     0.004 |       0.000 |      0.004 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
 | Vcco18    |       1.800 |     0.242 |       0.238 |      0.004 |
@@ -88,7 +89,7 @@ Table of Contents
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
 | Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
-| Vccbram   |       1.000 |     0.001 |       0.000 |      0.001 |
+| Vccbram   |       1.000 |     0.002 |       0.001 |      0.001 |
 | MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
 | MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
 | Vccadc    |       1.800 |     0.022 |       0.002 |      0.020 |
@@ -171,25 +172,31 @@ Table of Contents
 +--------------------------------------+-----------+
 | Name                                 | Power (W) |
 +--------------------------------------+-----------+
-| design_1_wrapper                     |     1.048 |
-|   design_1_i                         |     1.047 |
+| design_1_wrapper                     |     1.063 |
+|   design_1_i                         |     1.062 |
 |     axi_gpio_0                       |     0.001 |
 |       U0                             |     0.001 |
 |     axi_timer_0                      |     0.002 |
 |       U0                             |     0.002 |
 |     axi_timer_1                      |     0.002 |
 |       U0                             |     0.002 |
+|     axis_data_fifo_0                 |     0.001 |
+|       inst                           |     0.001 |
+|     axis_data_fifo_1                 |     0.002 |
+|       inst                           |     0.002 |
 |     clk_wiz_1                        |     0.107 |
 |       inst                           |     0.107 |
-|     microblaze_0                     |     0.012 |
-|       U0                             |     0.012 |
+|     microblaze_0                     |     0.014 |
+|       U0                             |     0.014 |
 |     microblaze_0_axi_periph          |     0.006 |
 |       m01_couplers                   |     0.003 |
 |       xbar                           |     0.002 |
-|     microblaze_0_local_memory        |     0.002 |
-|       lmb_bram                       |     0.002 |
-|     mig_7series_0                    |     0.912 |
-|       u_design_1_mig_7series_0_0_mig |     0.910 |
+|     microblaze_0_local_memory        |     0.009 |
+|       lmb_bram                       |     0.009 |
+|     mig_7series_0                    |     0.911 |
+|       u_design_1_mig_7series_0_0_mig |     0.909 |
+|     mult_coproc_0                    |     0.004 |
+|       U0                             |     0.004 |
 +--------------------------------------+-----------+
 
 

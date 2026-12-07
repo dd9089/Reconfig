@@ -1,10 +1,10 @@
 -- Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
--- Date        : Fri Dec  4 17:33:06 2026
+-- Date        : Mon Dec  7 11:09:30 2026
 -- Host        : Pacheco running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim
---               C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part2/Part2.srcs/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_sim_netlist.vhdl
+-- Command     : write_vhdl -force -mode funcsim -rename_top design_1_mig_7series_0_0 -prefix
+--               design_1_mig_7series_0_0_ design_1_mig_7series_0_0_sim_netlist.vhdl
 -- Design      : design_1_mig_7series_0_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -29,8 +29,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_arb_select is
     cke_r_reg_1 : in STD_LOGIC_VECTOR ( 0 to 0 );
     p_0_in : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_arb_select : entity is "mig_7series_v4_2_arb_select";
 end design_1_mig_7series_0_0_mig_7series_v4_2_arb_select;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_arb_select is
@@ -152,8 +150,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter is
     \RD_PRI_REG.wr_wait_limit_reg[4]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \RD_PRI_REG.rd_wait_limit_reg[4]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter : entity is "mig_7series_v4_2_axi_mc_cmd_arbiter";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter is
@@ -1117,8 +1113,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm is
     \axlen_reg[7]\ : in STD_LOGIC_VECTOR ( 7 downto 0 );
     \axlen_reg[7]_0\ : in STD_LOGIC_VECTOR ( 7 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm : entity is "mig_7series_v4_2_axi_mc_cmd_fsm";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm is
@@ -2377,8 +2371,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo is
     wvalid_int : in STD_LOGIC;
     \cnt_read_reg[0]_1\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo : entity is "mig_7series_v4_2_axi_mc_fifo";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo is
@@ -5052,8 +5044,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd is
     CLK : in STD_LOGIC;
     \axaddr_incr_reg[26]_1\ : in STD_LOGIC_VECTOR ( 26 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd : entity is "mig_7series_v4_2_axi_mc_incr_cmd";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd is
@@ -6047,8 +6037,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel is
     wdata_d2 : in STD_LOGIC_VECTOR ( 127 downto 0 );
     \mc_app_wdf_mask_reg_reg[15]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel : entity is "mig_7series_v4_2_axi_mc_w_channel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel is
@@ -12019,8 +12007,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm is
     \axqos_reg[3]\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     \axqos_reg[3]_0\ : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm : entity is "mig_7series_v4_2_axi_mc_wr_cmd_fsm";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm is
@@ -13426,8 +13412,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd is
     CLK : in STD_LOGIC;
     \axlen_cnt_reg[3]_1\ : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd : entity is "mig_7series_v4_2_axi_mc_wrap_cmd";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd is
@@ -13827,8 +13811,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_common is
     maint_zq_r : in STD_LOGIC;
     \rfc_zq_xsdll_timer.rfc_zq_xsdll_timer_r_reg[7]_1\ : in STD_LOGIC_VECTOR ( 1 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_common : entity is "mig_7series_v4_2_bank_common";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_common;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_common is
@@ -14508,8 +14490,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare is
     \req_bank_r_lcl_reg[2]_1\ : in STD_LOGIC_VECTOR ( 2 downto 0 );
     \req_col_r_reg[9]_1\ : in STD_LOGIC_VECTOR ( 6 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare : entity is "mig_7series_v4_2_bank_compare";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare is
@@ -17092,8 +17072,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue is
     set_order_q : in STD_LOGIC;
     \order_q_r_reg[0]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue : entity is "mig_7series_v4_2_bank_queue";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue is
@@ -20264,8 +20242,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_state is
     \starve_limit_cntr_r_reg[0]_0\ : in STD_LOGIC;
     D : in STD_LOGIC_VECTOR ( 1 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_state : entity is "mig_7series_v4_2_bank_state";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_state;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_state is
@@ -22632,8 +22608,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf is
     mmcm_clk : out STD_LOGIC;
     sys_clk_i : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf : entity is "mig_7series_v4_2_clk_ibuf";
 end design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf is
@@ -22682,8 +22656,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_col_mach is
     \read_fifo.head_r_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     E : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_col_mach : entity is "mig_7series_v4_2_col_mach";
 end design_1_mig_7series_0_0_mig_7series_v4_2_col_mach;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_col_mach is
@@ -23322,8 +23294,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice is
     m_valid_i_reg_3 : in STD_LOGIC;
     \storage_data1_reg[57]_1\ : in STD_LOGIC_VECTOR ( 44 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice : entity is "mig_7series_v4_2_ddr_axic_register_slice";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice is
@@ -30106,8 +30076,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io is
     iserdes_clkdiv : in STD_LOGIC;
     of_dqbus : in STD_LOGIC_VECTOR ( 35 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io : entity is "mig_7series_v4_2_ddr_byte_group_io";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io is
@@ -34772,8 +34740,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and is
     lopt_7 : in STD_LOGIC;
     lopt_8 : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and : entity is "mig_7series_v4_2_ddr_carry_and";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and is
@@ -39168,8 +39134,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and is
     wstrb_wrap_buffer_15 : in STD_LOGIC;
     \USE_FPGA.and2b1l_inst_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and : entity is "mig_7series_v4_2_ddr_carry_latch_and";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and is
@@ -39643,8 +39607,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or is
     \USE_FPGA_ADDR.ADDR_GEN[4].FDRE_inst_0\ : in STD_LOGIC;
     addr : in STD_LOGIC_VECTOR ( 4 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or : entity is "mig_7series_v4_2_ddr_carry_latch_or";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or is
@@ -39866,8 +39828,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or is
     lopt_7 : in STD_LOGIC;
     lopt_8 : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or : entity is "mig_7series_v4_2_ddr_carry_or";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or is
@@ -40188,8 +40148,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo is
     ififo_rst : in STD_LOGIC;
     CLK : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo : entity is "mig_7series_v4_2_ddr_if_post_fifo";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo is
@@ -45741,8 +45699,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo is
     \wr_ptr_timing_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     E : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo : entity is "mig_7series_v4_2_ddr_of_pre_fifo";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo is
@@ -50840,8 +50796,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr is
     \detect_rd_cnt_reg[2]_0\ : in STD_LOGIC;
     prech_done : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr : entity is "mig_7series_v4_2_ddr_phy_dqs_found_cal_hr";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr is
@@ -53998,8 +53952,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init is
     \phy_ctl_wd_i1_reg[21]\ : in STD_LOGIC;
     \phy_ctl_wd_i1_reg[22]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init : entity is "mig_7series_v4_2_ddr_phy_init";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init is
@@ -68030,8 +67982,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl is
     \cnt_shift_r_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     SS : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl : entity is "mig_7series_v4_2_ddr_phy_rdlvl";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl is
@@ -84706,8 +84656,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon is
     \device_temp_101_reg[11]_1\ : in STD_LOGIC_VECTOR ( 11 downto 0 );
     \two_dec_min_limit_reg[11]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon : entity is "mig_7series_v4_2_ddr_phy_tempmon";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon is
@@ -92380,8 +92328,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal is
     \cal2_state_r[3]_i_3_0\ : in STD_LOGIC;
     prech_done : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal : entity is "mig_7series_v4_2_ddr_phy_wrcal";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal is
@@ -96882,8 +96828,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay is
     SR : in STD_LOGIC_VECTOR ( 0 to 0 );
     delay_done_reg_0 : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay : entity is "mig_7series_v4_2_ddr_phy_wrlvl_off_delay";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay is
@@ -97723,8 +97667,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure is
     prbs_rdlvl_done_pulse : in STD_LOGIC;
     \en_cnt_div4.enable_wrlvl_cnt_reg[4]\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure : entity is "mig_7series_v4_2_infrastructure";
 end design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure is
@@ -98715,8 +98657,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl is
     \rstdiv2_sync_r_reg[11]\ : in STD_LOGIC;
     ref_dll_lock : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl : entity is "mig_7series_v4_2_iodelay_ctrl";
 end design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl is
@@ -98948,8 +98888,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl is
     \wtr_timer.wtr_cnt_r_reg[1]_1\ : in STD_LOGIC;
     \wtr_timer.wtr_cnt_r_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl : entity is "mig_7series_v4_2_rank_cntrl";
 end design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl is
@@ -99305,8 +99243,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb is
     \grant_r_reg[2]_2\ : in STD_LOGIC;
     CLK : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb : entity is "mig_7series_v4_2_round_robin_arb";
 end design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb is
@@ -102779,8 +102715,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_tempmon is
     in0 : in STD_LOGIC;
     \device_temp_r_reg[11]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_tempmon : entity is "mig_7series_v4_2_tempmon";
 end design_1_mig_7series_0_0_mig_7series_v4_2_tempmon;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_tempmon is
@@ -104790,8 +104724,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd is
     \app_addr_r1_reg[3]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     D : in STD_LOGIC_VECTOR ( 22 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd : entity is "mig_7series_v4_2_ui_cmd";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd is
@@ -106196,8 +106128,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data is
     load_s2 : in STD_LOGIC;
     \not_strict_mode.app_rd_data_reg[127]_2\ : in STD_LOGIC_VECTOR ( 127 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data : entity is "mig_7series_v4_2_ui_rd_data";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data is
@@ -108659,8 +108589,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ui_wr_data is
     app_wdf_data : in STD_LOGIC_VECTOR ( 127 downto 0 );
     app_wdf_mask : in STD_LOGIC_VECTOR ( 15 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ui_wr_data : entity is "mig_7series_v4_2_ui_wr_data";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ui_wr_data;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ui_wr_data is
@@ -114897,8 +114825,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col is
     req_bank_rdy_r_13 : in STD_LOGIC;
     \grant_r[3]_i_3\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col : entity is "mig_7series_v4_2_arb_row_col";
 end design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col is
@@ -115229,8 +115155,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel is
     app_wdf_rdy : in STD_LOGIC;
     wvalid_int : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel : entity is "mig_7series_v4_2_axi_mc_b_channel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel is
@@ -115316,8 +115240,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator is
     \int_addr_reg[3]_3\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     \axlen_cnt_reg[3]_2\ : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator : entity is "mig_7series_v4_2_axi_mc_cmd_translator";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator is
@@ -115491,8 +115413,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel is
     \cnt_read_reg[5]_1\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     E : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel : entity is "mig_7series_v4_2_axi_mc_r_channel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel is
@@ -115736,8 +115656,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl is
     \order_q_r_reg[1]_0\ : in STD_LOGIC;
     \order_q_r_reg[0]\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl : entity is "mig_7series_v4_2_bank_cntrl";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl is
@@ -117438,8 +117356,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice is
     \storage_data1_reg[57]_0\ : in STD_LOGIC_VECTOR ( 44 downto 0 );
     \storage_data1_reg[57]_1\ : in STD_LOGIC_VECTOR ( 44 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice : entity is "mig_7series_v4_2_ddr_axi_register_slice";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice is
@@ -117908,8 +117824,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane is
     \gen_mux_rd_div4.gen_mux_rd[5].mux_rd_fall1_r_reg[5]\ : in STD_LOGIC_VECTOR ( 1 downto 0 );
     \gen_mux_rd_div4.gen_mux_rd[7].mux_rd_fall1_r_reg[7]\ : in STD_LOGIC_VECTOR ( 1 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane : entity is "mig_7series_v4_2_ddr_byte_lane";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane is
@@ -121394,8 +121308,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top is
     pi_dqs_found_lanes : in STD_LOGIC_VECTOR ( 1 downto 0 );
     delay_done_reg : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top : entity is "mig_7series_v4_2_ddr_calib_top";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top is
@@ -123575,8 +123487,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo is
     \USE_RTL_CURR_WORD.current_word_q_reg[3]_1\ : in STD_LOGIC;
     next_word_i : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo : entity is "mig_7series_v4_2_ddr_command_fifo";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo is
@@ -128208,8 +128118,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel is
     sel_2 : in STD_LOGIC;
     \USE_FPGA.and_inst\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel : entity is "mig_7series_v4_2_ddr_comparator_sel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel is
@@ -128367,8 +128275,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static is
     lopt_4 : in STD_LOGIC;
     lopt_5 : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static : entity is "mig_7series_v4_2_ddr_comparator_sel_static";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static is
@@ -128728,8 +128634,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_rank_common is
     \rfc_zq_xsdll_timer.rfc_zq_xsdll_timer_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \rfc_zq_xsdll_timer.rfc_zq_xsdll_timer_r_reg[0]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_rank_common : entity is "mig_7series_v4_2_rank_common";
 end design_1_mig_7series_0_0_mig_7series_v4_2_rank_common;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_rank_common is
@@ -129761,8 +129665,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ui_top is
     app_wdf_mask : in STD_LOGIC_VECTOR ( 15 downto 0 );
     \not_strict_mode.app_rd_data_reg[127]_1\ : in STD_LOGIC_VECTOR ( 127 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ui_top : entity is "mig_7series_v4_2_ui_top";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ui_top;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ui_top is
@@ -130161,8 +130063,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux is
     req_bank_rdy_r_13 : in STD_LOGIC;
     \grant_r[3]_i_3\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux : entity is "mig_7series_v4_2_arb_mux";
 end design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux is
@@ -130412,8 +130312,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel is
     \int_addr_reg[1]_0\ : in STD_LOGIC_VECTOR ( 1 downto 0 );
     \axlen_cnt_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel : entity is "mig_7series_v4_2_axi_mc_ar_channel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel is
@@ -131041,8 +130939,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel is
     \int_addr_reg[1]_0\ : in STD_LOGIC_VECTOR ( 1 downto 0 );
     \axlen_cnt_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel : entity is "mig_7series_v4_2_axi_mc_aw_channel";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel is
@@ -131764,8 +131660,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer is
     \axaddr_incr_p_reg0_carry__4\ : in STD_LOGIC_VECTOR ( 26 downto 0 );
     \USE_REGISTER.M_AXI_AADDR_q_reg[6]_0\ : in STD_LOGIC_VECTOR ( 6 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer : entity is "mig_7series_v4_2_ddr_a_upsizer";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer is
@@ -134947,8 +134841,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes is
     calib_sel : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gen_mux_rd_div4.gen_mux_rd[0].mux_rd_rise1_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes : entity is "mig_7series_v4_2_ddr_phy_4lanes";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes is
@@ -136081,8 +135973,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer is
     SR : in STD_LOGIC_VECTOR ( 1 downto 0 );
     D : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer : entity is "mig_7series_v4_2_ddr_r_upsizer";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer is
@@ -138829,8 +138719,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer is
     \USE_WRITE.wr_cmd_mask\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     D : in STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer : entity is "mig_7series_v4_2_ddr_w_upsizer";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer is
@@ -146643,8 +146531,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach is
     \wtr_timer.wtr_cnt_r_reg[1]_0\ : in STD_LOGIC;
     \rfc_zq_xsdll_timer.rfc_zq_xsdll_timer_r_reg[0]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach : entity is "mig_7series_v4_2_rank_mach";
 end design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach is
@@ -146858,8 +146744,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach is
     \req_col_r_reg[9]\ : in STD_LOGIC_VECTOR ( 6 downto 0 );
     \q_entry_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach : entity is "mig_7series_v4_2_bank_mach";
 end design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach is
@@ -147940,8 +147824,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer is
     \storage_data1_reg[57]_0\ : in STD_LOGIC_VECTOR ( 44 downto 0 );
     SR : in STD_LOGIC_VECTOR ( 1 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer : entity is "mig_7series_v4_2_ddr_axi_upsizer";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer is
@@ -149281,8 +149163,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy is
     calib_sel : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gen_mux_rd_div4.gen_mux_rd[0].mux_rd_rise1_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy : entity is "mig_7series_v4_2_ddr_mc_phy";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy is
@@ -149957,8 +149837,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc is
     \storage_data2_reg[130]\ : in STD_LOGIC_VECTOR ( 127 downto 0 );
     \cnt_read_reg[5]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc : entity is "mig_7series_v4_2_axi_mc";
 end design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc is
@@ -151215,8 +151093,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper is
     calib_sel : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gen_mux_rd_div4.gen_mux_rd[0].mux_rd_rise1_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper : entity is "mig_7series_v4_2_ddr_mc_phy_wrapper";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper is
@@ -152583,8 +152459,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_mc is
     \read_fifo.head_r_reg[0]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \read_fifo.tail_r_reg[0]_0\ : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_mc : entity is "mig_7series_v4_2_mc";
 end design_1_mig_7series_0_0_mig_7series_v4_2_mc;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_mc is
@@ -153799,8 +153673,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top is
     \out_fifo_i_69__1\ : in STD_LOGIC_VECTOR ( 5 downto 0 );
     mc_cs_n : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top : entity is "mig_7series_v4_2_ddr_phy_top";
 end design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top is
@@ -155260,8 +155132,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc is
     \en_cnt_div4.enable_wrlvl_cnt_reg[4]\ : in STD_LOGIC;
     \device_temp_101_reg[11]\ : in STD_LOGIC_VECTOR ( 11 downto 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc : entity is "mig_7series_v4_2_mem_intfc";
 end design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc is
@@ -155810,8 +155680,6 @@ entity design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi is
     s_axi_rready : in STD_LOGIC;
     s_axi_bready : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi : entity is "mig_7series_v4_2_memc_ui_top_axi";
 end design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi is
@@ -157129,8 +156997,6 @@ entity design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig is
     s_axi_rready : in STD_LOGIC;
     s_axi_bready : in STD_LOGIC
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig : entity is "design_1_mig_7series_0_0_mig";
 end design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig;
 
 architecture STRUCTURE of design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig is

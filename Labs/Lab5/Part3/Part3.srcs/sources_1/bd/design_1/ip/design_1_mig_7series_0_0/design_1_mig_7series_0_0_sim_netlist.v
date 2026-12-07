@@ -1,10 +1,10 @@
 // Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-// Date        : Fri Dec  4 17:33:05 2026
+// Date        : Mon Dec  7 11:09:29 2026
 // Host        : Pacheco running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim
-//               C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part2/Part2.srcs/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_sim_netlist.v
+// Command     : write_verilog -force -mode funcsim -rename_top design_1_mig_7series_0_0 -prefix
+//               design_1_mig_7series_0_0_ design_1_mig_7series_0_0_sim_netlist.v
 // Design      : design_1_mig_7series_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -2100,7 +2100,6 @@ module design_1_mig_7series_0_0
         .\write_buffer.wr_buf_out_data_reg[117] ({\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [117],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [101],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [85],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [69],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [53],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [37],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [21],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [5],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [119],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [103],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [87],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [71],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [55],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [39],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [23],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [7],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [116],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [100],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [84],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [68],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [52],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [36],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [20],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [4],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [113],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [97],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [81],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [65],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [49],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [33],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [17],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [1],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [115],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [99],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [83],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [67],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [51],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [35],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [19],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [3],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [118],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [102],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [86],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [70],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [54],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [38],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [22],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [6],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [112],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [96],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [80],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [64],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [48],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [32],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [16],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [0],u_design_1_mig_7series_0_0_mig_n_155,u_design_1_mig_7series_0_0_mig_n_156,u_design_1_mig_7series_0_0_mig_n_157,u_design_1_mig_7series_0_0_mig_n_158,u_design_1_mig_7series_0_0_mig_n_159,u_design_1_mig_7series_0_0_mig_n_160,u_design_1_mig_7series_0_0_mig_n_161,u_design_1_mig_7series_0_0_mig_n_162,\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [114],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [98],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [82],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [66],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [50],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [34],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [18],\u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/mux_wrdata [2]}));
 endmodule
 
-(* ORIG_REF_NAME = "design_1_mig_7series_0_0_mig" *) 
 module design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig
    (\gen_ui_extra_clocks.mmcm_i ,
     app_ref_ack,
@@ -2586,7 +2585,6 @@ module design_1_mig_7series_0_0_design_1_mig_7series_0_0_mig
         .\write_buffer.wr_buf_out_data_reg[117] (\write_buffer.wr_buf_out_data_reg[117] ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_arb_mux" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux
    (granted_col_r_reg,
     insert_maint_r1_lcl_reg,
@@ -3141,7 +3139,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_arb_mux
         .rnk_config_r(rnk_config_r));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_arb_row_col" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col
    (granted_col_r_reg_0,
     insert_maint_r1_lcl_reg_0,
@@ -3800,7 +3797,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_arb_row_col
         .sent_row(sent_row));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_arb_select" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_arb_select
    (\col_mux.col_periodic_rd_r ,
     col_rd_wr_r,
@@ -3874,7 +3870,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_arb_select
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc
    (buffer_Full,
     word_complete_next_wrap,
@@ -4809,7 +4804,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_ar_channel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel
    (axready_reg,
     r_push,
@@ -5431,7 +5425,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_ar_channel
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_aw_channel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel
    (axready_reg,
     awvalid_int,
@@ -6032,7 +6025,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_aw_channel
         .R(axready_reg_0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_b_channel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel
    (Q,
     s_axi_bid,
@@ -6129,7 +6121,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_b_channel
         .R(\cnt_read_reg[0] ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_cmd_arbiter" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter
    (SS,
     \RD_PRI_REG.rd_cmd_hold_reg_0 ,
@@ -6984,7 +6975,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_arbiter
         .O(\RD_PRI_REG.rd_cmd_hold_reg_0 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_cmd_fsm" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm
    (axready_reg_0,
     E,
@@ -8093,7 +8083,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_fsm
         .O(\USE_REGISTER.M_AXI_AADDR_q_reg[7] ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_cmd_translator" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator
    (out,
     \int_addr_reg[3] ,
@@ -8391,7 +8380,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_cmd_translator__paramete
         .\int_addr_reg[3]_4 (\int_addr_reg[3]_3 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_fifo" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo
    (bid_i,
     Q,
@@ -10581,7 +10569,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_fifo__parameterized1
         .O(load_stage1));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_incr_cmd" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd
    (out,
     \axlen_cnt_reg[3]_0 ,
@@ -11380,7 +11367,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_incr_cmd__parameterized0
         .R(\axlen_cnt_reg[3]_1 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_r_channel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel
    (\cnt_read_reg[5] ,
     \cnt_read_reg[4] ,
@@ -11513,7 +11499,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_r_channel
         .\trans_buf_out_r_reg[3] (trans_buf_out_r1));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_w_channel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel
    (wvalid_int,
     wready_reg_0,
@@ -15986,7 +15971,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_w_channel
         .R(valid_reg_0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_wr_cmd_fsm" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm
    (axready_reg_0,
     E,
@@ -17236,7 +17220,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wr_cmd_fsm
         .O(\memory_reg[7][0]_srl8_i_2_n_0 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_axi_mc_wrap_cmd" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd
    (\int_addr_reg[3]_0 ,
     \int_addr_reg[3]_1 ,
@@ -17593,7 +17576,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_axi_mc_wrap_cmd__parameterized0
         .R(\int_addr_reg[3]_2 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_cntrl" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl
    (idle_r,
     req_periodic_rd_r,
@@ -20146,7 +20128,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_cntrl__parameterized2
         .wr_this_rank_r(wr_this_rank_r));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_common" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_common
    (periodic_rd_ack_r_lcl_reg_0,
     accept_ns,
@@ -20713,7 +20694,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_common
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_compare" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare
    (req_periodic_rd_r,
     rd_wr_r_lcl_reg_0,
@@ -23094,7 +23074,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_compare_72
         .O(start_wtp_timer0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_mach" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach
    (periodic_rd_ack_r_lcl_reg,
     accept_ns,
@@ -24275,7 +24254,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_mach
         .was_wr0(was_wr0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_queue" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue
    (idle_r_lcl_reg_0,
     E,
@@ -27464,7 +27442,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_queue__parameterized2
         .R(wait_for_maint_r_lcl_reg_1));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_bank_state" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_bank_state
    (act_wait_r_lcl_reg_0,
     ras_timer_zero_r,
@@ -29786,7 +29763,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_bank_state__parameterized2
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_clk_ibuf" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf
    (mmcm_clk,
     sys_clk_i);
@@ -29799,7 +29775,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_clk_ibuf
   assign sys_clk_ibufg = sys_clk_i;
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_col_mach" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_col_mach
    (D,
     mc_wrdata_en_ns,
@@ -30302,7 +30277,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_col_mach
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_a_upsizer" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer
    (\USE_FPGA_VALID_WRITE.FDRE_I1 ,
     \USE_WRITE.wr_cmd_valid ,
@@ -33101,7 +33075,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_a_upsizer__parameterized0
         .O(r_rlast_i_4_n_0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_axi_register_slice" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice
    (reset_reg_0,
     aresetn_0,
@@ -33655,7 +33628,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_register_slice__paramet
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_axi_upsizer" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer
    (\USE_FPGA_VALID_WRITE.FDRE_I1 ,
     word_complete_next_wrap,
@@ -34873,7 +34845,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axi_upsizer
         .\storage_data1_reg[57]_1 (\storage_data1_reg[57]_0 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_axic_register_slice" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice
    (m_valid_i_reg_0,
     s_axi_arready,
@@ -40223,7 +40194,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_axic_register_slice__parame
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_byte_group_io" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io
    (mem_dqs_out,
     mem_dqs_ts,
@@ -44794,7 +44764,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_group_io__parameterize
         .TQ(\NLW_output_[9].oserdes_dq_.sdr.oserdes_dq_i_TQ_UNCONNECTED ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_byte_lane" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane
    (out,
     mem_dqs_out,
@@ -48703,7 +48672,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_byte_lane__parameterized2
         .SYSCLK(CLK));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_calib_top" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top
    (po_ck_addr_cmd_delay_done,
     dqs_po_dec_done,
@@ -51155,7 +51123,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_calib_top
         .wrlvl_byte_redo(wrlvl_byte_redo));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_carry_and" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and
    (last_word,
     \USE_WRITE.wr_cmd_modified ,
@@ -55139,7 +55106,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_and_9
         .S({\NLW_USE_FPGA.and_inst_CARRY4_S_UNCONNECTED [3:1],s_axi_wlast}));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_carry_latch_and" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and
    (wrap_qualifier_0,
     wrap_qualifier_1,
@@ -55590,7 +55556,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_and_61
         .SRI(\USE_FPGA.I_n_1 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_carry_latch_or" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or
    (\USE_FPGA_VALID_WRITE.sel_new_write ,
     hsum_A_4,
@@ -55792,7 +55757,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_latch_or_63
         .O(hsum_A_4));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_carry_or" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or
    (word_complete_rest,
     \USE_FPGA.S_n ,
@@ -55939,7 +55903,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_carry_or_44
         .O(use_wrap_buffer_reg));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_command_fifo" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo
    (\USE_FPGA_VALID_WRITE.FDRE_I1_0 ,
     \USE_FF_OUT.USE_FPGA_OUTPUT_PIPELINE.FDRE_inst_0 ,
@@ -59978,7 +59941,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_command_fifo_57
         .O(\USE_REGISTER.M_AXI_AVALID_q_reg ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_comparator_sel" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel
    (\USE_FPGA_LAST_WORD.last_beat_curr_word ,
     sel_0,
@@ -60138,7 +60100,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_37
         .lopt_1(\^lopt_5 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_comparator_sel_static" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static
    (\USE_FPGA_WORD_COMPLETED.next_word_wrap ,
     Q,
@@ -60478,7 +60439,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_comparator_sel_static__para
         .p_1_out(p_1_out));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_if_post_fifo" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo
    (\rd_ptr_timing_reg[1]_0 ,
     init_complete_r1_timing_reg,
@@ -65512,7 +65472,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_if_post_fifo_79
         .R(ififo_rst));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_mc_phy" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy
    (out,
     mem_dqs_out,
@@ -67388,7 +67347,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy
         .R(\mcGo_r_reg[0]_0 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_mc_phy_wrapper" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper
    (out,
     A_rst_primitives,
@@ -69786,7 +69744,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_mc_phy_wrapper
         .O(ddr2_we_n));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_of_pre_fifo" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo
    (\my_empty_reg[5]_0 ,
     \my_empty_reg[3]_0 ,
@@ -73768,7 +73725,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_of_pre_fifo__parameterized1
         .R(ofifo_rst));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_4lanes" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes
    (out,
     mem_dqs_out,
@@ -75919,7 +75875,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_4lanes
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_dqs_found_cal_hr" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr
    (init_dqsfound_done_r2,
     init_dqsfound_done_r_reg_0,
@@ -78317,7 +78272,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_dqs_found_cal_hr
         .R(in0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_init" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init
    (prech_done,
     out,
@@ -89263,7 +89217,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_init
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_rdlvl" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl
    (\rd_mux_sel_r_reg[0]_0 ,
     new_cnt_cpt_r_reg_0,
@@ -102315,7 +102268,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_rdlvl
         .O(D[0]));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_tempmon" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon
    (pi_f_inc_reg_0,
     pi_f_dec_reg_0,
@@ -107667,7 +107619,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_tempmon
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_top" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top
    (out,
     A_rst_primitives_reg,
@@ -109494,7 +109445,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_top
         .\wr_ptr_timing_reg[0]_4 (u_ddr_calib_top_n_246));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_wrcal" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal
    (E,
     wrcal_prech_req,
@@ -113135,7 +113085,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrcal
         .R(wrcal_done_reg_1));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_phy_wrlvl_off_delay" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay
    (delay_done_r4_reg_0,
     po_delay_done_r4_reg_0,
@@ -113811,7 +113760,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_phy_wrlvl_off_delay
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_r_upsizer" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer
    (word_complete_next_wrap_1,
     word_complete_next_wrap_ready,
@@ -115959,7 +115907,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_r_upsizer
         .R(ARESET));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ddr_w_upsizer" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer
    (word_complete_next_wrap,
     word_complete_next_wrap_valid,
@@ -122475,7 +122422,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ddr_w_upsizer
         .R(ARESET));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_infrastructure" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure
    (\gen_ui_extra_clocks.mmcm_i_i_1_0 ,
     CLK,
@@ -123349,7 +123295,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_infrastructure
         .O(SS));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_iodelay_ctrl" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl
    (rst_tmp,
     AS,
@@ -123516,7 +123461,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_iodelay_ctrl
         .RST(rst_ref));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_mc" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_mc
    (periodic_rd_ack_r_lcl_reg,
     accept_ns,
@@ -124522,7 +124466,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_mc
         .\wtr_timer.wtr_cnt_r_reg[1]_0 (bank_mach0_n_117));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_mem_intfc" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc
    (periodic_rd_ack_r,
     accept_ns,
@@ -125700,7 +125643,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_mem_intfc
         .was_wr0(was_wr0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_memc_ui_top_axi" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi
    (app_ref_ack,
     out,
@@ -127004,7 +126946,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_memc_ui_top_axi
         .O(wrap_buffer_available_i_1__0_n_0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_rank_cntrl" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl
    (\periodic_rd_generation.read_this_rank_r ,
     inhbt_act_faw_r,
@@ -127338,7 +127279,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_rank_cntrl
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_rank_common" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_rank_common
    (maint_prescaler_tick_r,
     \maintenance_request.maint_srx_r_lcl_reg_0 ,
@@ -128109,7 +128049,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_rank_common
         .O(wait_for_maint_r_lcl_reg_2));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_rank_mach" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach
    (maint_srx_r,
     maint_zq_r,
@@ -128377,7 +128316,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_rank_mach
         .wait_for_maint_r_lcl_reg_6(wait_for_maint_r_lcl_reg_6));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_round_robin_arb" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb
    (\maintenance_request.maint_rank_r_lcl_reg[0] ,
     \maintenance_request.maint_sre_ns ,
@@ -131405,7 +131343,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_round_robin_arb__parameterized1
         .R(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_tempmon" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_tempmon
    (D,
     mmcm_clk,
@@ -132924,7 +132861,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_tempmon
         .R(\xadc_supplied_temperature.rst_r2 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ui_cmd" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd
    (E,
     app_en_r2_reg_0,
@@ -133977,7 +133913,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ui_cmd
         .O(\wr_req_counter.wr_req_cnt_r_reg[0] ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ui_rd_data" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data
    (\not_strict_mode.status_ram.rd_buf_we_r1_reg_0 ,
     ADDRA,
@@ -136317,7 +136252,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ui_rd_data
         .R(\not_strict_mode.rd_buf.rd_buf_indx_copy_r_reg[0]_0 ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ui_top" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ui_top
    (\not_strict_mode.status_ram.rd_buf_we_r1_reg ,
     \rd_buf_indx.rd_buf_indx_r_reg[4] ,
@@ -137153,7 +137087,6 @@ module design_1_mig_7series_0_0_mig_7series_v4_2_ui_top
         .\write_data_control.wb_wr_data_addr_r_reg[2]_0 (\write_data_control.wb_wr_data_addr_r_reg[2] ));
 endmodule
 
-(* ORIG_REF_NAME = "mig_7series_v4_2_ui_wr_data" *) 
 module design_1_mig_7series_0_0_mig_7series_v4_2_ui_wr_data
    (wr_data_buf_addr,
     p_0_in,

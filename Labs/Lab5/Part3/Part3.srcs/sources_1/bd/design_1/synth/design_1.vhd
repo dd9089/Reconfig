@@ -1,7 +1,7 @@
 --Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
---Date        : Fri Dec  4 17:28:55 2026
+--Date        : Mon Dec  7 15:13:50 2026
 --Host        : Pacheco running 64-bit major release  (build 9200)
 --Command     : generate_target design_1.bd
 --Design      : design_1
@@ -3415,7 +3415,7 @@ entity design_1 is
     usb_uart_txd : out STD_LOGIC
   );
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of design_1 : entity is "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=35,numReposBlks=26,numNonXlnxBlks=0,numHierBlks=9,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=7,da_board_cnt=11,da_mb_cnt=1,synth_mode=OOC_per_IP}";
+  attribute CORE_GENERATION_INFO of design_1 : entity is "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=38,numReposBlks=29,numNonXlnxBlks=0,numHierBlks=9,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=7,da_board_cnt=11,da_clkrst_cnt=2,da_mb_cnt=1,synth_mode=OOC_per_IP}";
   attribute HW_HANDOFF : string;
   attribute HW_HANDOFF of design_1 : entity is "design_1.hwdef";
 end design_1;
@@ -3474,7 +3474,15 @@ architecture STRUCTURE of design_1 is
     Dbg_Capture : in STD_LOGIC;
     Dbg_Update : in STD_LOGIC;
     Debug_Rst : in STD_LOGIC;
-    Dbg_Disable : in STD_LOGIC
+    Dbg_Disable : in STD_LOGIC;
+    M0_AXIS_TLAST : out STD_LOGIC;
+    M0_AXIS_TDATA : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    M0_AXIS_TVALID : out STD_LOGIC;
+    M0_AXIS_TREADY : in STD_LOGIC;
+    S0_AXIS_TLAST : in STD_LOGIC;
+    S0_AXIS_TDATA : in STD_LOGIC_VECTOR ( 31 downto 0 );
+    S0_AXIS_TVALID : in STD_LOGIC;
+    S0_AXIS_TREADY : out STD_LOGIC
   );
   end component design_1_microblaze_0_0;
   component design_1_mdm_1_0 is
@@ -3494,10 +3502,10 @@ architecture STRUCTURE of design_1 is
   component design_1_clk_wiz_1_0 is
   port (
     resetn : in STD_LOGIC;
-    clk_out1 : out STD_LOGIC;
-    locked : out STD_LOGIC;
     clk_in1 : in STD_LOGIC;
-    clk_out2 : out STD_LOGIC
+    clk_out1 : out STD_LOGIC;
+    clk_out2 : out STD_LOGIC;
+    locked : out STD_LOGIC
   );
   end component design_1_clk_wiz_1_0;
   component design_1_rst_clk_wiz_1_100M_0 is
@@ -3734,6 +3742,54 @@ architecture STRUCTURE of design_1 is
     irq : out STD_LOGIC
   );
   end component design_1_axi_intc_0_0;
+  component design_1_axis_data_fifo_0_0 is
+  port (
+    s_axis_aresetn : in STD_LOGIC;
+    s_axis_aclk : in STD_LOGIC;
+    s_axis_tvalid : in STD_LOGIC;
+    s_axis_tready : out STD_LOGIC;
+    s_axis_tdata : in STD_LOGIC_VECTOR ( 31 downto 0 );
+    s_axis_tlast : in STD_LOGIC;
+    m_axis_tvalid : out STD_LOGIC;
+    m_axis_tready : in STD_LOGIC;
+    m_axis_tdata : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    m_axis_tlast : out STD_LOGIC
+  );
+  end component design_1_axis_data_fifo_0_0;
+  component design_1_axis_data_fifo_1_0 is
+  port (
+    s_axis_aresetn : in STD_LOGIC;
+    s_axis_aclk : in STD_LOGIC;
+    s_axis_tvalid : in STD_LOGIC;
+    s_axis_tready : out STD_LOGIC;
+    s_axis_tdata : in STD_LOGIC_VECTOR ( 31 downto 0 );
+    s_axis_tstrb : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    s_axis_tlast : in STD_LOGIC;
+    m_axis_tvalid : out STD_LOGIC;
+    m_axis_tready : in STD_LOGIC;
+    m_axis_tdata : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    m_axis_tstrb : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    m_axis_tlast : out STD_LOGIC
+  );
+  end component design_1_axis_data_fifo_1_0;
+  component design_1_mult_coproc_0_0 is
+  port (
+    s00_axis_tdata : in STD_LOGIC_VECTOR ( 31 downto 0 );
+    s00_axis_tstrb : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    s00_axis_tlast : in STD_LOGIC;
+    s00_axis_tvalid : in STD_LOGIC;
+    s00_axis_tready : out STD_LOGIC;
+    s00_axis_aclk : in STD_LOGIC;
+    s00_axis_aresetn : in STD_LOGIC;
+    m00_axis_tdata : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    m00_axis_tstrb : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    m00_axis_tlast : out STD_LOGIC;
+    m00_axis_tvalid : out STD_LOGIC;
+    m00_axis_tready : in STD_LOGIC;
+    m00_axis_aclk : in STD_LOGIC;
+    m00_axis_aresetn : in STD_LOGIC
+  );
+  end component design_1_mult_coproc_0_0;
   signal axi_gpio_0_GPIO2_TRI_O : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal axi_gpio_0_GPIO_TRI_I : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal axi_intc_0_interrupt_INTERRUPT : STD_LOGIC;
@@ -3741,10 +3797,22 @@ architecture STRUCTURE of design_1 is
   signal axi_timer_1_interrupt : STD_LOGIC;
   signal axi_uartlite_0_UART_RxD : STD_LOGIC;
   signal axi_uartlite_0_UART_TxD : STD_LOGIC;
+  signal axis_data_fifo_0_M_AXIS_TDATA : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal axis_data_fifo_0_M_AXIS_TLAST : STD_LOGIC;
+  signal axis_data_fifo_0_M_AXIS_TREADY : STD_LOGIC;
+  signal axis_data_fifo_0_M_AXIS_TVALID : STD_LOGIC;
+  signal axis_data_fifo_1_M_AXIS_TDATA : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal axis_data_fifo_1_M_AXIS_TLAST : STD_LOGIC;
+  signal axis_data_fifo_1_M_AXIS_TREADY : STD_LOGIC;
+  signal axis_data_fifo_1_M_AXIS_TVALID : STD_LOGIC;
   signal clk_wiz_1_clk_out2 : STD_LOGIC;
   signal clk_wiz_1_locked : STD_LOGIC;
   signal mdm_1_debug_sys_rst : STD_LOGIC;
   signal microblaze_0_Clk : STD_LOGIC;
+  signal microblaze_0_M0_AXIS_TDATA : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal microblaze_0_M0_AXIS_TLAST : STD_LOGIC;
+  signal microblaze_0_M0_AXIS_TREADY : STD_LOGIC;
+  signal microblaze_0_M0_AXIS_TVALID : STD_LOGIC;
   signal microblaze_0_M_AXI_DP_ARADDR : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal microblaze_0_M_AXI_DP_ARPROT : STD_LOGIC_VECTOR ( 2 downto 0 );
   signal microblaze_0_M_AXI_DP_ARREADY : STD_LOGIC;
@@ -3927,6 +3995,11 @@ architecture STRUCTURE of design_1 is
   signal mig_7series_0_mmcm_locked : STD_LOGIC;
   signal mig_7series_0_ui_clk : STD_LOGIC;
   signal mig_7series_0_ui_clk_sync_rst : STD_LOGIC;
+  signal mult_coproc_0_M00_AXIS_TDATA : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal mult_coproc_0_M00_AXIS_TLAST : STD_LOGIC;
+  signal mult_coproc_0_M00_AXIS_TREADY : STD_LOGIC;
+  signal mult_coproc_0_M00_AXIS_TSTRB : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal mult_coproc_0_M00_AXIS_TVALID : STD_LOGIC;
   signal reset_1 : STD_LOGIC;
   signal rst_clk_wiz_1_100M_bus_struct_reset : STD_LOGIC_VECTOR ( 0 to 0 );
   signal rst_clk_wiz_1_100M_mb_reset : STD_LOGIC;
@@ -3941,6 +4014,7 @@ architecture STRUCTURE of design_1 is
   signal NLW_axi_timer_1_generateout1_UNCONNECTED : STD_LOGIC;
   signal NLW_axi_timer_1_pwm0_UNCONNECTED : STD_LOGIC;
   signal NLW_axi_uartlite_0_interrupt_UNCONNECTED : STD_LOGIC;
+  signal NLW_axis_data_fifo_1_m_axis_tstrb_UNCONNECTED : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal NLW_microblaze_0_Interrupt_Ack_UNCONNECTED : STD_LOGIC_VECTOR ( 0 to 1 );
   signal NLW_mig_7series_0_init_calib_complete_UNCONNECTED : STD_LOGIC;
   signal NLW_mig_7series_0_ui_addn_clk_0_UNCONNECTED : STD_LOGIC;
@@ -4130,6 +4204,34 @@ axi_uartlite_0: component design_1_axi_uartlite_0_1
       s_axi_wvalid => microblaze_0_axi_periph_M00_AXI_WVALID,
       tx => axi_uartlite_0_UART_TxD
     );
+axis_data_fifo_0: component design_1_axis_data_fifo_0_0
+     port map (
+      m_axis_tdata(31 downto 0) => axis_data_fifo_0_M_AXIS_TDATA(31 downto 0),
+      m_axis_tlast => axis_data_fifo_0_M_AXIS_TLAST,
+      m_axis_tready => axis_data_fifo_0_M_AXIS_TREADY,
+      m_axis_tvalid => axis_data_fifo_0_M_AXIS_TVALID,
+      s_axis_aclk => microblaze_0_Clk,
+      s_axis_aresetn => rst_clk_wiz_1_100M_peripheral_aresetn(0),
+      s_axis_tdata(31 downto 0) => microblaze_0_M0_AXIS_TDATA(31 downto 0),
+      s_axis_tlast => microblaze_0_M0_AXIS_TLAST,
+      s_axis_tready => microblaze_0_M0_AXIS_TREADY,
+      s_axis_tvalid => microblaze_0_M0_AXIS_TVALID
+    );
+axis_data_fifo_1: component design_1_axis_data_fifo_1_0
+     port map (
+      m_axis_tdata(31 downto 0) => axis_data_fifo_1_M_AXIS_TDATA(31 downto 0),
+      m_axis_tlast => axis_data_fifo_1_M_AXIS_TLAST,
+      m_axis_tready => axis_data_fifo_1_M_AXIS_TREADY,
+      m_axis_tstrb(3 downto 0) => NLW_axis_data_fifo_1_m_axis_tstrb_UNCONNECTED(3 downto 0),
+      m_axis_tvalid => axis_data_fifo_1_M_AXIS_TVALID,
+      s_axis_aclk => microblaze_0_Clk,
+      s_axis_aresetn => rst_clk_wiz_1_100M_peripheral_aresetn(0),
+      s_axis_tdata(31 downto 0) => mult_coproc_0_M00_AXIS_TDATA(31 downto 0),
+      s_axis_tlast => mult_coproc_0_M00_AXIS_TLAST,
+      s_axis_tready => mult_coproc_0_M00_AXIS_TREADY,
+      s_axis_tstrb(3 downto 0) => mult_coproc_0_M00_AXIS_TSTRB(3 downto 0),
+      s_axis_tvalid => mult_coproc_0_M00_AXIS_TVALID
+    );
 clk_wiz_1: component design_1_clk_wiz_1_0
      port map (
       clk_in1 => sys_clock_1,
@@ -4183,6 +4285,10 @@ microblaze_0: component design_1_microblaze_0_0
       Interrupt => axi_intc_0_interrupt_INTERRUPT,
       Interrupt_Ack(0 to 1) => NLW_microblaze_0_Interrupt_Ack_UNCONNECTED(0 to 1),
       Interrupt_Address(0 to 31) => B"00000000000000000000000000000000",
+      M0_AXIS_TDATA(31 downto 0) => microblaze_0_M0_AXIS_TDATA(31 downto 0),
+      M0_AXIS_TLAST => microblaze_0_M0_AXIS_TLAST,
+      M0_AXIS_TREADY => microblaze_0_M0_AXIS_TREADY,
+      M0_AXIS_TVALID => microblaze_0_M0_AXIS_TVALID,
       M_AXI_DP_ARADDR(31 downto 0) => microblaze_0_M_AXI_DP_ARADDR(31 downto 0),
       M_AXI_DP_ARPROT(2 downto 0) => microblaze_0_M_AXI_DP_ARPROT(2 downto 0),
       M_AXI_DP_ARREADY => microblaze_0_M_AXI_DP_ARREADY,
@@ -4204,6 +4310,10 @@ microblaze_0: component design_1_microblaze_0_0
       M_AXI_DP_WVALID => microblaze_0_M_AXI_DP_WVALID,
       Read_Strobe => microblaze_0_dlmb_1_READSTROBE,
       Reset => rst_clk_wiz_1_100M_mb_reset,
+      S0_AXIS_TDATA(31 downto 0) => axis_data_fifo_1_M_AXIS_TDATA(31 downto 0),
+      S0_AXIS_TLAST => axis_data_fifo_1_M_AXIS_TLAST,
+      S0_AXIS_TREADY => axis_data_fifo_1_M_AXIS_TREADY,
+      S0_AXIS_TVALID => axis_data_fifo_1_M_AXIS_TVALID,
       Write_Strobe => microblaze_0_dlmb_1_WRITESTROBE
     );
 microblaze_0_axi_periph: entity work.design_1_microblaze_0_axi_periph_1
@@ -4447,6 +4557,23 @@ mig_7series_0: component design_1_mig_7series_0_0
       ui_addn_clk_0 => NLW_mig_7series_0_ui_addn_clk_0_UNCONNECTED,
       ui_clk => mig_7series_0_ui_clk,
       ui_clk_sync_rst => mig_7series_0_ui_clk_sync_rst
+    );
+mult_coproc_0: component design_1_mult_coproc_0_0
+     port map (
+      m00_axis_aclk => microblaze_0_Clk,
+      m00_axis_aresetn => rst_clk_wiz_1_100M_peripheral_aresetn(0),
+      m00_axis_tdata(31 downto 0) => mult_coproc_0_M00_AXIS_TDATA(31 downto 0),
+      m00_axis_tlast => mult_coproc_0_M00_AXIS_TLAST,
+      m00_axis_tready => mult_coproc_0_M00_AXIS_TREADY,
+      m00_axis_tstrb(3 downto 0) => mult_coproc_0_M00_AXIS_TSTRB(3 downto 0),
+      m00_axis_tvalid => mult_coproc_0_M00_AXIS_TVALID,
+      s00_axis_aclk => microblaze_0_Clk,
+      s00_axis_aresetn => rst_clk_wiz_1_100M_peripheral_aresetn(0),
+      s00_axis_tdata(31 downto 0) => axis_data_fifo_0_M_AXIS_TDATA(31 downto 0),
+      s00_axis_tlast => axis_data_fifo_0_M_AXIS_TLAST,
+      s00_axis_tready => axis_data_fifo_0_M_AXIS_TREADY,
+      s00_axis_tstrb(3 downto 0) => B"1111",
+      s00_axis_tvalid => axis_data_fifo_0_M_AXIS_TVALID
     );
 rst_clk_wiz_1_100M: component design_1_rst_clk_wiz_1_100M_0
      port map (
