@@ -16,7 +16,7 @@ z = floor(imgSize/20);
 delete(instrfind);
 
 % Create a serial port object
-serialPort = serial('/dev/ttyUSB1', 'BaudRate', 115200, 'DataBits', 8, 'Parity', 'none', 'StopBit', 1, 'OutputBufferSize', imgSize, 'InputBufferSize', imgSize);
+serialPort = serial('COM3', 'BaudRate', 115200, 'DataBits', 8, 'Parity', 'none', 'StopBit', 1, 'OutputBufferSize', imgSize, 'InputBufferSize', imgSize, 'Timeout', 200);
 
 % open the serial port for reading/writing
 fopen(serialPort);
@@ -32,38 +32,40 @@ fprintf('Writing Image Data to FPGA... '); tic;
 fwrite(serialPort, im_orig(:)); toc;
 
 % TODO Uncomment to receive timing values (LSB first)
-%write_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6;
-%fprintf('Reported time: %g\n', write_time);
-%
-%fprintf('\n');
+write_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6;
+fprintf('Reported time: %g\n', write_time);
+
+fprintf('\n');
 
 
 %% PROCESS IMAGE
 
 % TODO Uncomment to receive timing values (LSB first)
-%fprintf('Waiting for image to process... '); tic;
-%proc_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6; toc;    % Data expected lowest significant byte first
-%
-%fprintf('Reported time: %g\n', proc_time);
-%fprintf('\n');
+fprintf('Waiting for image to process... '); tic;
+proc_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6; toc;    % Data expected lowest significant byte first
+
+fprintf('Reported time: %g\n', proc_time);
+fprintf('\n');
 
 
 %% READ IMAGE
 
 fprintf('Reading image back from FPGA... '); tic;
-B = fread(serialPort, size(A), 'uint8'); toc;
+B = fread(serialPort, size(im_orig), 'uint8'); toc;
+
+B = reshape(B, numRows, numCols);
 
 % TODO Uncomment to receive timing values (LSB first)
-%read_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6;
-%fprintf('Reported time: %g\n', read_time);
-%
-%fclose(serialPort);
+read_time = double(uint32(fread(serialPort, 1, 'uint32'))) / 100.000e6;
+fprintf('Reported time: %g\n', read_time);
+
+fclose(serialPort);
 
 %% OUTPUT
 
 figure;
 subplot(1,2,1);
-imshow(mat2gray(A,[0 255]));
+imshow(mat2gray(im_orig,[0 255]));
 title('Original');
 subplot(1,2,2);
 imshow(mat2gray(B,[0 255]));

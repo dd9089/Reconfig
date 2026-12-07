@@ -72,12 +72,7 @@ int main()
 
     while(1)
     {
-    	printf("T0=%08x CSR0=%03x ISR=%x IER=%x MER=%x\r\n",
-    	    XTmrCtr_GetTimerCounterReg(XPAR_AXI_TIMER_0_BASEADDR, 0),
-    	    XTmrCtr_GetControlStatusReg(XPAR_AXI_TIMER_0_BASEADDR, 0),
-    	    XIntc_In32(XPAR_INTC_0_BASEADDR + XIN_ISR_OFFSET),
-    	    XIntc_In32(XPAR_INTC_0_BASEADDR + XIN_IER_OFFSET),
-    	    XIntc_In32(XPAR_INTC_0_BASEADDR + XIN_MER_OFFSET));
+    	printf(".");
         for(i = 0; i < 99999; i++);
     }
 }
