@@ -20,39 +20,27 @@ clients =
 	{ client_name = "sdk"; 
 		rules = (
 			{
-				context="sdk\\\\hardware/1796422146241";
-				xml_map="sdk\\\\hardware/1796422146241";
-				html_map="sdk\\\\hardware/1796422146241";
+				context="sdk\\\\hardware/1796669636618";
+				xml_map="sdk\\\\hardware/1796669636618";
+				html_map="sdk\\\\hardware/1796669636618";
 				html_format="UnisimStatsStyle";
 			},
 			{
-				context="sdk\\\\bsp/1796422200873";
-				xml_map="sdk\\\\bsp/1796422200873";
-				html_map="sdk\\\\bsp/1796422200873";
+				context="sdk\\\\bsp/1796669762389";
+				xml_map="sdk\\\\bsp/1796669762389";
+				html_map="sdk\\\\bsp/1796669762389";
 				html_format="UnisimStatsStyle";
 			},
 			{
-				context="sdk\\\\application/1796422204467";
-				xml_map="sdk\\\\application/1796422204467";
-				html_map="sdk\\\\application/1796422204467";
+				context="sdk\\\\application/1796669766408";
+				xml_map="sdk\\\\application/1796669766408";
+				html_map="sdk\\\\application/1796669766408";
 				html_format="UnisimStatsStyle";
 			},
 			{
-				context="sdk\\\\application/1796422261547";
-				xml_map="sdk\\\\application/1796422261547";
-				html_map="sdk\\\\application/1796422261547";
-				html_format="UnisimStatsStyle";
-			},
-			{
-				context="sdk\\\\application/1796422763402";
-				xml_map="sdk\\\\application/1796422763402";
-				html_map="sdk\\\\application/1796422763402";
-				html_format="UnisimStatsStyle";
-			},
-			{
-				context="sdk\\\\bsp/1796575247914";
-				xml_map="sdk\\\\bsp/1796575247914";
-				html_map="sdk\\\\bsp/1796575247914";
+				context="sdk\\\\bsp/1796693176520";
+				xml_map="sdk\\\\bsp/1796693176520";
+				html_map="sdk\\\\bsp/1796693176520";
 				html_format="UnisimStatsStyle";
 			}
 		);

@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename resource &apos;SafeInterruptsTest/src/InterruptsTest.c&apos; to &apos;SafeInterruptsTest.c&apos;" description="Rename resource &apos;InterruptsTest.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/InterruptsTest.c" name="SafeInterruptsTest.c" stamp="1796599587247" updateReferences="true"/>
-</session>

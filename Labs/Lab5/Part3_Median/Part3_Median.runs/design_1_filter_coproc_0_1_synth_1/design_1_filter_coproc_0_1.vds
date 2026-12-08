@@ -1,0 +1,444 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Dec  7 19:34:15 2026
+# Process ID: 36068
+# Current directory: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.runs/design_1_filter_coproc_0_1_synth_1
+# Command line: vivado.exe -log design_1_filter_coproc_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_filter_coproc_0_1.tcl
+# Log file: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.runs/design_1_filter_coproc_0_1_synth_1/design_1_filter_coproc_0_1.vds
+# Journal file: C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.runs/design_1_filter_coproc_0_1_synth_1\vivado.jou
+#-----------------------------------------------------------
+source design_1_filter_coproc_0_1.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/filter_coproc_1.0'.
+WARNING: [IP_Flow 19-2207] Repository 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/filter_coproc_1.0' already exists; ignoring attempt to add it again.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/filter_coproc_1.0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/ip_repo/mult_coproc_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.1/data/ip'.
+Command: synth_design -top design_1_filter_coproc_0_1 -part xc7a100tcsg324-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 2920 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 752.246 ; gain = 177.191
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_filter_coproc_0_1' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ip/design_1_filter_coproc_0_1/synth/design_1_filter_coproc_0_1.vhd:75]
+	Parameter C_M00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_START_COUNT bound to: 32 - type: integer 
+	Parameter C_S00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'filter_coproc_v1_0' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/hdl/filter_coproc_v1_0.vhd:5' bound to instance 'U0' of component 'filter_coproc_v1_0' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ip/design_1_filter_coproc_0_1/synth/design_1_filter_coproc_0_1.vhd:130]
+INFO: [Synth 8-638] synthesizing module 'filter_coproc_v1_0' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/hdl/filter_coproc_v1_0.vhd:47]
+	Parameter C_S00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXIS_START_COUNT bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'median_top' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_top.vhd:34' bound to instance 'filter_inst' of component 'median_top' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/hdl/filter_coproc_v1_0.vhd:63]
+INFO: [Synth 8-638] synthesizing module 'median_top' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_top.vhd:44]
+INFO: [Synth 8-3491] module 'median_filter' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:34' bound to instance 'filter' of component 'median_filter' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_top.vhd:104]
+INFO: [Synth 8-638] synthesizing module 'median_filter' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:44]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's1' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:115]
+INFO: [Synth 8-638] synthesizing module 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'two_sort' (1#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:42]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's2' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:121]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's3' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:127]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's4' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:254]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's5' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:260]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's6' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:266]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's7' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:316]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's8' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:322]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's9' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:328]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's10' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:334]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's11' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:373]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's12' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:379]
+INFO: [Synth 8-3491] module 'two_sort' declared at 'c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/two_sort.vhd:34' bound to instance 's13' of component 'two_sort' [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:385]
+INFO: [Synth 8-256] done synthesizing module 'median_filter' (2#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_filter.vhd:44]
+INFO: [Synth 8-256] done synthesizing module 'median_top' (3#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/src/median_top.vhd:44]
+INFO: [Synth 8-256] done synthesizing module 'filter_coproc_v1_0' (4#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ipshared/18b1/hdl/filter_coproc_v1_0.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'design_1_filter_coproc_0_1' (5#1) [c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.srcs/sources_1/bd/design_1/ip/design_1_filter_coproc_0_1/synth/design_1_filter_coproc_0_1.vhd:75]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[31]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[30]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[29]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[28]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[27]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[26]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[25]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[24]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[23]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[22]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[21]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[20]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[19]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[18]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[17]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[16]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[15]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[14]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[13]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[12]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[11]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[10]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[9]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tdata[8]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tstrb[3]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tstrb[2]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tstrb[1]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tstrb[0]
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port s00_axis_tlast
+WARNING: [Synth 8-3331] design filter_coproc_v1_0 has unconnected port m00_axis_aresetn
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 821.242 ; gain = 246.188
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 821.242 ; gain = 246.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 821.242 ; gain = 246.188
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 929.625 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.125 . Memory (MB): peak = 931.633 ; gain = 2.008
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 19    
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 26    
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module two_sort 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 2     
+Module median_filter 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 18    
+Module median_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+Module filter_coproc_v1_0 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[15] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[14] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[13] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[12] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[11] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[10] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[9] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tdata[8] driven by constant 0
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tstrb[3] driven by constant 1
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tstrb[2] driven by constant 1
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tstrb[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port m00_axis_tstrb[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_filter_coproc_0_1 has port s00_axis_tready driven by constant 1
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port m00_axis_aresetn
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[31]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[30]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[29]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[28]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[27]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[26]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[25]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[24]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[23]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[22]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[21]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[20]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[19]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[18]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[17]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[16]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[15]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[14]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[13]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[12]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[11]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[10]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[9]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tdata[8]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tstrb[3]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tstrb[2]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tstrb[1]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tstrb[0]
+WARNING: [Synth 8-3331] design design_1_filter_coproc_0_1 has unconnected port s00_axis_tlast
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 931.633 ; gain = 356.578
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    13|
+|2     |LUT1   |     1|
+|3     |LUT2   |     1|
+|4     |LUT3   |    68|
+|5     |LUT4   |    66|
+|6     |LUT5   |    44|
+|7     |LUT6   |    64|
+|8     |FDRE   |   157|
++------+-------+------+
+
+Report Instance Areas: 
++------+----------------+-------------------+------+
+|      |Instance        |Module             |Cells |
++------+----------------+-------------------+------+
+|1     |top             |                   |   414|
+|2     |  U0            |filter_coproc_v1_0 |   414|
+|3     |    filter_inst |median_top         |   405|
+|4     |      filter    |median_filter      |   394|
+|5     |        s10     |two_sort_0         |     9|
+|6     |        s6      |two_sort_8         |     9|
+|7     |        s4      |two_sort_6         |     9|
+|8     |        s7      |two_sort_9         |     9|
+|9     |        s1      |two_sort           |     1|
+|10    |        s2      |two_sort_4         |     1|
+|11    |        s3      |two_sort_5         |     1|
+|12    |        s5      |two_sort_7         |     1|
+|13    |        s8      |two_sort_10        |     1|
+|14    |        s9      |two_sort_11        |     1|
+|15    |        s11     |two_sort_1         |     1|
+|16    |        s12     |two_sort_2         |     1|
+|17    |        s13     |two_sort_3         |     1|
++------+----------------+-------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 939.855 ; gain = 364.801
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 30 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:31 . Memory (MB): peak = 939.855 ; gain = 254.410
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 939.855 ; gain = 364.801
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 951.555 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+71 Infos, 62 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:37 ; elapsed = 00:00:44 . Memory (MB): peak = 951.555 ; gain = 634.973
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 951.555 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.runs/design_1_filter_coproc_0_1_synth_1/design_1_filter_coproc_0_1.dcp' has been generated.
+WARNING: [Common 17-576] 'use_project_ipc' is deprecated. This option is deprecated and no longer used.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_filter_coproc_0_1, cache-ID = 8a1802f6440e9657
+INFO: [Coretcl 2-1174] Renamed 16 cell refs.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 951.555 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part3_Median/Part3_Median.runs/design_1_filter_coproc_0_1_synth_1/design_1_filter_coproc_0_1.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_filter_coproc_0_1_utilization_synth.rpt -pb design_1_filter_coproc_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  7 19:35:17 2026...
