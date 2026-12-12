@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section name="Workbench">
+	<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+		<item value="C:\Users\diego\Documents\Reconfig\Labs\Lab5\Part3_Median"/>
+	</list>
 	<section name="org.eclipse.ui.internal.ide.dialogs.ProjectContentsLocationArea">
 		<item value="C:\Users\diego\Documents\Reconfig\Labs\Lab5\Part2\Part2.sdk" key="OUTSIDE_LOCATION"/>
 	</section>

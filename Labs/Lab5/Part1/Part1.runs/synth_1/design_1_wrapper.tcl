@@ -17,7 +17,6 @@ proc create_report { reportName command } {
     send_msg_id runtcl-5 warning "$msg"
   }
 }
-set_param chipscope.maxJobs 4
 create_project -in_memory -part xc7a100tcsg324-1
 
 set_param project.singleFileAddWarning.threshold 0
@@ -78,22 +77,6 @@ set_property used_in_implementation false [get_files -all c:/Users/diego/Documen
 set_property used_in_synthesis false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_1/design_1_auto_ds_1_clocks.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_1/design_1_auto_ds_1_clocks.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_1/design_1_auto_ds_1_ooc.xdc]
-set_property used_in_synthesis false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_2/design_1_auto_ds_2_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_2/design_1_auto_ds_2_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_2/design_1_auto_ds_2_ooc.xdc]
-set_property used_in_synthesis false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_3/design_1_auto_ds_3_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_3/design_1_auto_ds_3_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_3/design_1_auto_ds_3_ooc.xdc]
-set_property used_in_synthesis false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_4/design_1_auto_ds_4_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_4/design_1_auto_ds_4_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_auto_ds_4/design_1_auto_ds_4_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_timer_0_1/design_1_axi_timer_0_1.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_timer_0_1/design_1_axi_timer_0_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_timer_1_0/design_1_axi_timer_1_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_timer_1_0/design_1_axi_timer_1_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_intc_0_0/design_1_axi_intc_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_intc_0_0/design_1_axi_intc_0_0_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_axi_intc_0_0/design_1_axi_intc_0_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all C:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/design_1_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/diego/Documents/Reconfig/Labs/Lab5/Part1/Part1.srcs/sources_1/bd/design_1/ip/design_1_microblaze_0_0/data/mb_bootloop_le.elf]
 
